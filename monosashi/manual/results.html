@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>判定結果と手放した記録の使い方 — モノサシ 取扱説明書</title>
-<meta name="description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」の使い方を詳しく解説。">
+<title>判定結果・手放した記録・大切なものの使い方 — モノサシ 取扱説明書</title>
+<meta name="description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」、残す持ち物を別枠にしまう「大切なもの」の使い方を詳しく解説。">
 <link rel="canonical" href="https://tya-kaihatsu.com/monosashi/manual/results.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="判定結果と手放した記録の使い方 — モノサシ 取扱説明書">
-<meta property="og:description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」の使い方を詳しく解説。">
+<meta property="og:title" content="判定結果・手放した記録・大切なものの使い方 — モノサシ 取扱説明書">
+<meta property="og:description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」、残す持ち物を別枠にしまう「大切なもの」の使い方を詳しく解説。">
 <meta property="og:url" content="https://tya-kaihatsu.com/monosashi/manual/results.html">
 <meta property="og:image" content="https://tya-kaihatsu.com/monosashi/manual/images/08_results_keep.png">
 <meta property="og:site_name" content="ちゃ開発組">
@@ -16,8 +16,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="ちゃ開発組">
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:title" content="判定結果と手放した記録の使い方 — モノサシ 取扱説明書">
-<meta name="twitter:description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」の使い方を詳しく解説。">
+<meta name="twitter:title" content="判定結果・手放した記録・大切なものの使い方 — モノサシ 取扱説明書">
+<meta name="twitter:description" content="スワイプを重ねて導き出された「必要」「不要」の判定結果の確認方法と、処分した持ち物を「捨てた・売った・譲った」として記録する「手放した記録」、残す持ち物を別枠にしまう「大切なもの」の使い方を詳しく解説。">
 <meta name="twitter:image" content="https://tya-kaihatsu.com/monosashi/manual/images/08_results_keep.png">
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -49,6 +49,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "はい。モノサシのスワイプを続けて「サヨナラでいいかも」と下方向にスワイプしていけば、判定の推移グラフが下がり、自然に「不要」側へと移動します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "「必要」と判定されたものを、処分せずにしまっておくことはできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。結果画面の「必要」タブで写真を長押しして選び、「大切にしまう」を押すと、「大切なもの」へしまえます。写真や判定の記録はそのまま残り、しまったものはモノサシの出題や結果・写真一覧には出なくなります。「大切なもの」画面から、いつでもモノサシに戻せます。"
       }
     }
   ]
@@ -113,7 +121,7 @@
 <div class="hero-banner">
   <span class="pill">機能 03</span>
   <h1>📋 判定結果と手放した記録</h1>
-  <p>日々のスワイプから浮かび上がった「必要」「不要」の判定結果と、手放した達成感を味わえる「手放した記録」を解説します。</p>
+  <p>日々のスワイプから浮かび上がった「必要」「不要」の判定結果と、手放した達成感を味わえる「手放した記録」、残すと決めたものをしまう「大切なもの」を解説します。</p>
 </div>
 
 <main class="container">
@@ -211,6 +219,97 @@
     </div>
   </section>
 
+  <section class="card-section" id="long-press-actions" aria-labelledby="long-press-heading">
+    <h2 id="long-press-heading">👆 長押しで選んで、まとめて操作</h2>
+    <p>結果画面で写真を<strong>長押し</strong>すると選択モードになり、ほかの写真もタップして続けて選べます。選んだ件数は「1件選択中」のように上部に表示され、画面下の操作ボタンで、選んだ写真をまとめて扱えます。</p>
+
+    <div class="feature-table-wrap">
+      <table class="feature-table">
+        <thead>
+          <tr>
+            <th>開いているタブ</th>
+            <th>操作ボタン</th>
+            <th>できること</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge-tag keep">必要</span></td>
+            <td><strong>キャンセル／削除／大切にしまう</strong></td>
+            <td>「大切にしまう」で、選んだ写真を「大切なもの」へしまいます（下の項目で解説）。</td>
+          </tr>
+          <tr>
+            <td><span class="badge-tag dispose">不要</span></td>
+            <td><strong>キャンセル／削除／手放した</strong></td>
+            <td>「手放した」で、捨てた・売った・譲ったのいずれかを選び、「手放した記録」に残します。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>ボタンは種類ごとに色分けされています。「大切にしまう」は金色、「手放した」は緑色、「削除」は橙色、「キャンセル」は赤色です。「大切にしまう」と「手放した」は、押すとすぐに実行されず、確認のダイアログが表示されます。</p>
+
+    <div class="shot-grid">
+      <div class="shot-card">
+        <img src="./images/19_results_treasure_select.png" alt="結果画面（必要タブ）で写真を選択し、キャンセル・削除・大切にしまうの操作ボタンが並んだ画面" width="542" height="1206" loading="lazy">
+        <div class="shot-caption">「必要」タブ：キャンセル／削除／大切にしまう</div>
+      </div>
+      <div class="shot-card">
+        <img src="./images/22_results_release_select.png" alt="結果画面（不要タブ）で写真を選択し、キャンセル・削除・手放したの操作ボタンが並んだ画面" width="542" height="1206" loading="lazy">
+        <div class="shot-caption">「不要」タブ：キャンセル／削除／手放した</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-section" id="treasured" aria-labelledby="treasured-heading">
+    <h2 id="treasured-heading">🎁 「大切なもの」へしまう</h2>
+    <p>「必要」と判定された写真のうち、これからも手元に残すと決めたものは、<strong>「大切なもの」</strong>という別枠にしまっておけます。写真や判定の記録は、そのまま残ります。しまった写真は、モノサシの出題・結果・写真一覧・件数の集計には出てこなくなるので、残すと決めたものを何度も判定しなくて済みます。</p>
+
+    <div class="step-list">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <div class="step-title">「必要」タブで写真を長押しして選ぶ</div>
+          <div class="step-desc">しまいたい写真を長押しして選択モードにし、ほかにもあればタップして続けて選びます。</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <div class="step-title">「大切にしまう」を押す</div>
+          <div class="step-desc">画面下の金色のボタンです。</div>
+        </div>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <div class="step-title">確認ダイアログで「しまう」を押す</div>
+          <div class="step-desc">「大切なものにしまいますか？」と表示されます。「しまう」で確定、「キャンセル」で取りやめます。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shot-card">
+      <img src="./images/20_treasure_confirm.png" alt="「大切なものにしまいますか？」の確認ダイアログ" width="542" height="1206" loading="lazy">
+      <div class="shot-caption">写真や判定の記録はそのまま残り、いつでもモノサシに戻せます</div>
+    </div>
+
+    <h3>しまった写真を見る・モノサシに戻す</h3>
+    <p>「必要」タブの右上にある<strong>「大切なもの（○個） &gt;」</strong>リンクをタップすると、「大切なもの」画面が開きます。しまった写真が新しい順に並び、写真をタップすると、判定の推移グラフを見られます。</p>
+    <p>モノサシに戻したいときは、「大切なもの」画面で写真を長押しして選び、<strong>「モノサシに戻す」</strong>を押します。戻した写真は、結果・モノサシ・写真一覧に戻ります。</p>
+
+    <div class="shot-grid">
+      <div class="shot-card">
+        <img src="./images/18_results_keep_treasured_link.png" alt="結果画面（必要タブ）の右上に「大切なもの」のリンクが表示された画面" width="542" height="1206" loading="lazy">
+        <div class="shot-caption">「必要」タブ右上の「大切なもの」リンク</div>
+      </div>
+      <div class="shot-card">
+        <img src="./images/21_treasured_list.png" alt="「大切なもの」画面。しまった写真が一覧で表示されている" width="542" height="1206" loading="lazy">
+        <div class="shot-caption">「大切なもの」画面：長押しで選んで「モノサシに戻す」</div>
+      </div>
+    </div>
+  </section>
+
   <section class="card-section" aria-labelledby="results-faq-heading">
     <h2 id="results-faq-heading">❓ 判定結果に関するFAQ</h2>
     <div class="faq-list">
@@ -220,7 +319,19 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">手放した記録に登録すると、写真はどうなりますか？</div>
-        <div class="faq-a">手放した持ち物は一覧からアーカイブされ、スワイプ判定には出題されなくなります。過去の成果として記録にのみ残ります。</div>
+        <div class="faq-a">確認のダイアログで「手放す」を押すと、その写真は削除され、元に戻せません。スワイプ判定にも出題されなくなります。「手放した記録」には、手放した数と手放し方（捨てた・売った・譲った）の記録だけが残ります。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">「大切なもの」にしまうと、写真や判定の記録は消えますか？</div>
+        <div class="faq-a">消えません。写真や判定の記録はそのまま残ります。しまった写真は、モノサシの出題や結果・写真一覧には出なくなり、「大切なもの」画面で見られます。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">「大切なもの」にしまった写真を、モノサシに戻せますか？</div>
+        <div class="faq-a">はい。結果画面の「必要」タブ右上の「大切なもの」を開き、写真を長押しして選んで「モノサシに戻す」を押すと、結果・モノサシ・写真一覧に戻ります。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">「大切なもの」にしまえるのは、どの写真ですか？</div>
+        <div class="faq-a">「必要」タブに表示されている写真です。「不要」タブの写真には、「大切にしまう」ではなく「手放した」のボタンが表示されます。</div>
       </div>
     </div>
   </section>
