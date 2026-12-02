@@ -58,14 +58,6 @@
         "@type": "Answer",
         "text": "「記録」画面の一番下に表示される「同期履歴（最新5件）」で確認できます。同期された日時と件数、および「成功」ステータスが表示されます。"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "天気や気温が表示されません",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "位置情報の許可が必要です。設定画面の「気温・気圧・天気の記録」で許可の状態を確認してください。許可していない場合、気温・気圧・天気は記録されませんが、血圧の記録には影響しません。"
-      }
     }
   ]
 }
@@ -144,7 +136,6 @@
       <a class="want-tag" href="#record-basic">・血圧と脈拍を入力して保存したい</a>
       <a class="want-tag" href="#record-levels">・血圧レベルの色分けルールを知りたい</a>
       <a class="want-tag" href="#record-reminder">・測定リマインダーを設定したい</a>
-      <a class="want-tag" href="#record-weather">・天気・気温・気圧も一緒に記録したい</a>
       <a class="want-tag" href="#record-sync">・Health Connectの同期履歴を確認したい</a>
     </div>
   </section>
@@ -215,27 +206,9 @@
       </div>
     </div>
 
-    <div class="step-item" id="record-weather">
-      <div class="step-header">
-        <span class="step-badge">STEP 4</span>
-        <h3 class="step-title">気温・気圧・天気の自動記録</h3>
-      </div>
-      <p>血圧を保存すると、そのときの気温・気圧・天気も自動で一緒に記録されます。記録画面の上部には、現在の天気・気温・気圧が表示されます。</p>
-      <ul>
-        <li><strong>気温・天気:</strong> 位置情報（おおよその位置）をもとに気象データから取得します。初回は位置情報の許可ダイアログで「許可」を選んでください。</li>
-        <li><strong>気圧:</strong> 端末に気圧センサーがある場合はその値を使います。センサーがない端末では、気象データの値を使います。</li>
-        <li><strong>位置情報を許可しない場合:</strong> 血圧・脈拍の記録は通常どおり使えます（その場合、気温・気圧・天気は記録されません）。</li>
-      </ul>
-
-      <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
-        <img src="./images/17_weather_home.png" alt="記録画面上部の天気・気温・気圧表示" width="542" height="1143" loading="lazy">
-        <div class="shot-caption">記録画面の上部に表示される現在の天気・気温・気圧</div>
-      </div>
-    </div>
-
     <div class="step-item" id="record-sync">
       <div class="step-header">
-        <span class="step-badge">STEP 5</span>
+        <span class="step-badge">STEP 4</span>
         <h3 class="step-title">Health Connect連携と同期履歴の確認</h3>
       </div>
       <p>Android標準の「Health Connect（ヘルスコネクト）」と連携している場合、記録を保存すると自動でHealth Connect側にも血圧データが同期されます。</p>
@@ -258,10 +231,6 @@
       <div class="faq-item">
         <h3 class="faq-q"><span class="faq-q-mark">Q</span> 1日に何回も測って記録できますか？</h3>
         <p class="faq-a">はい、朝・昼・夜など1日に何回でも記録できます。時間帯別のグラフ分析機能でも、朝・昼・夜ごとの血圧を自動で分類して比較できます。</p>
-      </div>
-      <div class="faq-item">
-        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 天気や気温が表示されません</h3>
-        <p class="faq-a">位置情報の許可が必要です。設定画面の「気温・気圧・天気の記録」で許可の状態を確認してください。許可していない場合、気温・気圧・天気は記録されませんが、血圧の記録には影響しません。</p>
       </div>
     </div>
   </section>

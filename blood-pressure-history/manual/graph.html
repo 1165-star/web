@@ -50,22 +50,6 @@
         "@type": "Answer",
         "text": "縦軸・横軸それぞれの点線は設定した「標準線（基準値）」を表しています。左下の領域にプロット点が集まるほど、最高血圧・最低血圧ともに基準値内に安定して収まっていることを示します。"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "グラフのデータはタップして詳細を見られますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。グラフの日付部分をタップすると、その日の記録（血圧・脈拍・気温・気圧・天気）をまとめたカードが表示されます。期間を切り替えても、タップした日の詳細を確認できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "気温や気圧のグラフが表示されません",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "気温・気圧・天気のグラフ表示はPREMIUMの機能です。また、記録時に気温・気圧が取得できていない期間は、血圧のグラフのみ表示されます。"
-      }
     }
   ]
 }
@@ -139,16 +123,14 @@
 
   <section class="card-section" aria-labelledby="intro-heading">
     <h2 id="intro-heading">📖 はじめに（この画面でできること）</h2>
-    <p>画面下部の<strong>「グラフ」</strong>タブでは、入力した血圧データを様々な角度からグラフィカルに可視化できます。上部のタブで「まとめて」「時間帯別」「総合」「気象との関係」を切り替えられます。</p>
+    <p>画面下部の<strong>「グラフ」</strong>タブでは、入力した血圧データを様々な角度からグラフィカルに可視化できます。上部のタブで「まとめて」「時間帯別」「総合」を切り替えられます。</p>
     <div class="want-tags" aria-label="このページの主な目的">
       <a class="want-tag" href="#graph-period">・表示期間を切り替えたり前後に移動したい</a>
       <a class="want-tag" href="#graph-summary">・全体の推移（最高・最低血圧）を見たい</a>
-      <a class="want-tag" href="#graph-weather">・血圧と気温・気圧・天気を並べて見比べたい</a>
       <a class="want-tag" href="#graph-time">・朝・昼・夜ごとの血圧を比較したい</a>
       <a class="want-tag" href="#graph-calendar">・カレンダーヒートマップで月間の状況を俯瞰したい</a>
       <a class="want-tag" href="#graph-scatter">・最高血圧×最低血圧の散布図を見たい</a>
       <a class="want-tag" href="#graph-range">・1日の中での血圧の振れ幅を確認したい</a>
-      <a class="want-tag" href="#graph-relation">・気温や気圧の変化と血圧の関係を見たい</a>
     </div>
   </section>
 
@@ -191,22 +173,9 @@
       </div>
     </div>
 
-    <div class="step-item" id="graph-weather">
-      <div class="step-header">
-        <span class="step-badge">STEP 3</span>
-        <h3 class="step-title">気温・気圧・天気も表示する（PREMIUM）</h3>
-      </div>
-      <p>PREMIUMでは、「気温・気圧・天気も表示」にチェックを入れると、血圧のグラフの下に気温と気圧のグラフが日付をそろえて並び、天気アイコンも表示されます。期間は最大6ヶ月まで選べます。気温・気圧の破線は「標準線（基準値）」で、設定画面で変更できます。</p>
-
-      <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
-        <img src="./images/19_graph_weather.png" alt="血圧のグラフと並べて表示される気温・気圧のグラフと天気アイコン" width="542" height="1143" loading="lazy">
-        <div class="shot-caption">血圧のグラフと日付をそろえて並ぶ気温・気圧のグラフと天気アイコン</div>
-      </div>
-    </div>
-
     <div class="step-item" id="graph-time">
       <div class="step-header">
-        <span class="step-badge">STEP 4</span>
+        <span class="step-badge">STEP 3</span>
         <h3 class="step-title">「時間帯別」タブで朝・昼・夜を比較する</h3>
       </div>
       <p>測定時刻に応じてデータを3つの時間帯に自動分類し、それぞれの推移を色分けして表示します。</p>
@@ -225,7 +194,7 @@
 
     <div class="step-item" id="graph-calendar">
       <div class="step-header">
-        <span class="step-badge">STEP 5</span>
+        <span class="step-badge">STEP 4</span>
         <h3 class="step-title">「総合」タブ：① カレンダーヒートマップ</h3>
       </div>
       <p>「総合」タブ内のサブタブ<strong>「カレンダー」</strong>を選ぶと、カレンダー形式で日ごとの血圧レベルがヒートマップ表示されます。</p>
@@ -239,7 +208,7 @@
 
     <div class="step-item" id="graph-scatter">
       <div class="step-header">
-        <span class="step-badge">STEP 6</span>
+        <span class="step-badge">STEP 5</span>
         <h3 class="step-title">「総合」タブ：② 最高×最低 散布図</h3>
       </div>
       <p>サブタブ<strong>「散布図」</strong>では、横軸に最低血圧、縦軸に最高血圧をとった散布図を表示します。</p>
@@ -253,7 +222,7 @@
 
     <div class="step-item" id="graph-range">
       <div class="step-header">
-        <span class="step-badge">STEP 7</span>
+        <span class="step-badge">STEP 6</span>
         <h3 class="step-title">「総合」タブ：③ 日次の振れ幅</h3>
       </div>
       <p>サブタブ<strong>「振れ幅」</strong>では、1日の中での「最小値から最大値までの幅」を縦の棒グラフで表します。</p>
@@ -262,28 +231,6 @@
       <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
         <img src="./images/10_graph_range.png" alt="日次の振れ幅グラフ画面" width="542" height="1206" loading="lazy">
         <div class="shot-caption">1日の血圧の変動幅の大きさがひと目でわかる振れ幅グラフ</div>
-      </div>
-    </div>
-
-    <div class="step-item" id="graph-relation">
-      <div class="step-header">
-        <span class="step-badge">STEP 8</span>
-        <h3 class="step-title">「気象との関係」タブで見比べる（PREMIUM）</h3>
-      </div>
-      <p>「気象との関係」タブでは、気温や気圧の変化と血圧の傾向を見比べられます。</p>
-      <ul>
-        <li><strong>「気温」:</strong> 気温のグループ（10℃未満／10〜20℃／20℃以上）ごとの平均血圧を棒グラフで表示します。</li>
-        <li><strong>「気圧の変化」:</strong> 前日の平均気圧との差（下がった日／変わらない日／上がった日）ごとの平均血圧を表示します。</li>
-        <li><strong>散布図:</strong> 1回の記録を1点として、気温（または気圧の変化）と血圧の関係を点で確認できます。</li>
-      </ul>
-      <div class="callout">
-        <div class="callout-title">💡 傾向の目安としてご覧ください</div>
-        表示される関係は傾向の目安です。気温や気圧が血圧の変化の原因であることを示すものではありません。診断や治療の判断には使わず、医師にご相談ください。
-      </div>
-
-      <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
-        <img src="./images/20_graph_relation.png" alt="「気象との関係」タブの画面" width="542" height="1143" loading="lazy">
-        <div class="shot-caption">気温・気圧の変化と血圧の傾向を見比べられる「気象との関係」タブ</div>
       </div>
     </div>
   </section>
@@ -297,15 +244,7 @@
       </div>
       <div class="faq-item">
         <h3 class="faq-q"><span class="faq-q-mark">Q</span> グラフのデータはタップして詳細を見られますか？</h3>
-        <p class="faq-a">はい。グラフの日付部分をタップすると、その日の記録（血圧・脈拍・気温・気圧・天気）をまとめたカードが表示されます。期間を切り替えても、タップした日の詳細を確認できます。</p>
-        <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
-          <img src="./images/21_graph_daycard.png" alt="グラフの日付をタップして表示されるその日の記録カード" width="542" height="1143" loading="lazy">
-          <div class="shot-caption">日付をタップすると表示される、その日の記録をまとめたカード</div>
-        </div>
-      </div>
-      <div class="faq-item">
-        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 気温や気圧のグラフが表示されません</h3>
-        <p class="faq-a">気温・気圧・天気のグラフ表示はPREMIUMの機能です。また、記録時に気温・気圧が取得できていない期間は、血圧のグラフのみ表示されます。</p>
+        <p class="faq-a">推移グラフの各プロット点や一覧画面のカードで、測定日時の詳細値を確認できます。</p>
       </div>
     </div>
   </section>
