@@ -78,13 +78,13 @@
 <a class="back-link" href="./">&larr; アプリのページへ / Back to app page</a>
 
 <h1>プライバシーポリシー(血圧メモ)</h1>
-<p class="updated">最終更新日: 2026年11月12日</p>
+<p class="updated">最終更新日: 2026年12月4日</p>
 
 <p>「血圧メモ」(以下「本アプリ」)は、開発者(以下「当方」)が提供するiOS/Android向けアプリです。本ポリシーは、本アプリが取得する情報とその取り扱いについて説明します。</p>
 
 <h2>1. 記録データの取り扱い(血圧・脈拍・メモ等)</h2>
 <ul>
-  <li>本アプリに入力した血圧・脈拍・メモ、および測定リマインダーやテーマ設定などのデータは、すべて<strong>お使いの端末内にのみ保存</strong>され、当方のサーバーには一切送信されません。</li>
+  <li>本アプリに入力した血圧・脈拍・メモ、記録に付く気温・気圧・天気、および測定リマインダーやテーマ設定などのデータは、すべて<strong>お使いの端末内にのみ保存</strong>され、当方のサーバーには一切送信されません。ただし、気温・天気を取得するため、おおよその位置のみを、下記6のとおり気象データの提供元に送信します(記録データそのものは送信しません)。</li>
   <li>アプリをアンインストールすると、これらの端末内データは削除されます。</li>
   <li>「バックアップ」機能で作成したバックアップファイルは、ユーザー自身が指定した保存先(端末のストレージ等)にのみ書き出されます。当方や第三者のサーバーに送信されることはありません。</li>
 </ul>
@@ -112,22 +112,32 @@
 <h2>5. アクセス解析(Firebase / Googleアナリティクス)</h2>
 <ul>
   <li>本アプリは、利用状況の把握とアプリの改善のために、Google の Firebase / Googleアナリティクスを利用しています(Android版)。</li>
-  <li>収集する情報: 利用状況(画面の表示)、デバイスの識別子、おおよその位置(国や地域レベル)。血圧・脈拍・メモなどの記録データは含まれません。</li>
+  <li>収集する情報: 利用状況(画面の表示、「無料でPREMIUM」の利用)、デバイスの識別子、おおよその位置(国や地域レベル)。血圧・脈拍・メモなどの記録データは含まれません。</li>
   <li>利用目的: アプリの改善のための分析。</li>
   <li>収集した情報は Google が処理します。詳細は <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリからの情報の Google による使用</a>および <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase のプライバシーとセキュリティ</a>をご確認ください。</li>
   <li>オプトアウト: 端末の設定(Android の「設定」→「Google」→「広告」)から広告IDの削除やリセットができます。また、アプリをアンインストールすることで、以後の情報の送信を停止できます。</li>
 </ul>
 
-<h2>6. 第三者への情報提供</h2>
-<p>上記(Google AdMob、Firebase / Googleアナリティクス、RevenueCat/Google Play・App Store の決済処理)以外の目的で、取得した情報を第三者に提供・販売することはありません。</p>
+<h2>6. 位置情報と気象データ(気温・気圧・天気の記録)</h2>
+<ul>
+  <li>本アプリは、血圧を保存した時点の気温・気圧・天気を記録・表示するために、ユーザーが許可した場合に限り、端末の<strong>おおよその位置</strong>(約1km単位。正確な位置は使用しません)を取得します。位置情報は、アプリを使用している間のみ取得し、バックグラウンドでは取得しません。</li>
+  <li>おおよその位置は、気象データの提供元である<strong>MET Norway(ノルウェー気象研究所)</strong>に送信されます。送信する情報は、小数点以下2桁に丸めた緯度・経度と、アプリ名・連絡先のURLを含む User-Agent です。通信の仕組み上、端末の<strong>IPアドレスも提供元に届き</strong>、提供元のアクセスログ(ノルウェーのデータセンター)に記録されます。通信は暗号化(HTTPS)されており、当方のサーバーを経由しません。当方が位置情報やIPアドレスを受け取ることはありません。</li>
+  <li>取得した気温・気圧・天気は、血圧の記録とともに、<strong>お使いの端末内にのみ保存</strong>されます。</li>
+  <li>気圧は、端末の気圧センサーの値を優先して記録します(センサーの読み取りに、通信や位置情報は使いません)。センサーのない端末では、提供元の値を使います。</li>
+  <li>位置情報を許可しなくても、血圧の記録などの機能は、これまでどおり使えます(気温・天気は記録されません)。許可は、いつでも端末の設定から変更できます。</li>
+  <li>気象データの出典: MET Norway(<a href="https://api.met.no/doc/License" target="_blank" rel="noopener">ライセンス: CC BY 4.0 / NLOD 2.0</a>、<a href="https://developer.yr.no/doc/TermsOfService/" target="_blank" rel="noopener">利用規約</a>)。本アプリは、提供元の予報データを加工して表示しています。提供元が本アプリを推奨・保証しているものではありません。</li>
+</ul>
 
-<h2>7. お子様のご利用について</h2>
+<h2>7. 第三者への情報提供</h2>
+<p>上記(Google AdMob、Firebase / Googleアナリティクス、RevenueCat/Google Play・App Store の決済処理、気象データの提供元 MET Norway)以外の目的で、取得した情報を第三者に提供・販売することはありません。</p>
+
+<h2>8. お子様のご利用について</h2>
 <p>本アプリは子供を主な対象としたアプリではありません。</p>
 
-<h2>8. 本ポリシーの変更</h2>
+<h2>9. 本ポリシーの変更</h2>
 <p>法令の変更や機能追加に伴い、本ポリシーの内容を予告なく変更する場合があります。変更後の内容は本ページに掲載した時点で効力を持ちます。</p>
 
-<h2>9. サブスクリプションの解約について</h2>
+<h2>10. サブスクリプションの解約について</h2>
 <div class="contact">
   サブスクリプションの解約(支払いの停止)は、ご利用のストアの購読管理画面から行えます。<br>
   ・Google Play: <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a><br>
@@ -137,13 +147,13 @@
 <hr class="lang-divider">
 
 <h1>Privacy Policy (BP Notebook)</h1>
-<p class="updated">Last updated: November 12, 2026</p>
+<p class="updated">Last updated: December 4, 2026</p>
 
 <p>"BP Notebook" ("the App") is provided for iOS/Android by the developer ("we", "us"). This policy explains what information the App collects and how it is handled.</p>
 
 <h2>1. Blood pressure records, pulse, and notes</h2>
 <ul>
-  <li>All data you enter in the App — blood pressure readings, pulse, notes, reminder settings, theme preferences, etc. — is stored <strong>only on your device</strong> and is never sent to our servers.</li>
+  <li>All data you enter in the App — blood pressure readings, pulse, notes, the temperature, air pressure and weather attached to records, reminder settings, theme preferences, etc. — is stored <strong>only on your device</strong> and is never sent to our servers. To obtain the temperature and weather, however, your approximate location only is sent to the weather data provider, as described in section 6 below (your records themselves are not sent).</li>
   <li>Uninstalling the App deletes this on-device data.</li>
   <li>Backup files created with the in-app "Backup" feature are written only to the location you choose on your own device or storage. They are never uploaded to our servers or any third party.</li>
 </ul>
@@ -171,22 +181,32 @@
 <h2>5. Analytics (Firebase / Google Analytics)</h2>
 <ul>
   <li>To understand usage and improve the App, the Android version uses Google's Firebase / Google Analytics.</li>
-  <li>Information collected: usage (screens viewed), device identifiers, and approximate location (country or region level). Your blood pressure, pulse and note records are not included.</li>
+  <li>Information collected: usage (screens viewed, use of "Free PREMIUM"), device identifiers, and approximate location (country or region level). Your blood pressure, pulse and note records are not included.</li>
   <li>Purpose: analysis to improve the App.</li>
   <li>The collected information is processed by Google. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> for details.</li>
   <li>Opt-out: you can delete or reset your advertising ID in your device settings (Android Settings → Google → Ads). You can also stop further data transmission by uninstalling the App.</li>
 </ul>
 
-<h2>6. Third-party sharing</h2>
-<p>We do not share or sell collected information to third parties other than as described above (Google AdMob, Firebase / Google Analytics, RevenueCat / Google Play &amp; App Store billing).</p>
+<h2>6. Location and weather data (recording temperature, air pressure and weather)</h2>
+<ul>
+  <li>To record and display the temperature, air pressure and weather at the moment you save a blood pressure reading, the App obtains your device's <strong>approximate location</strong> (about 1 km; your exact location is not used), only if you allow it. Location is obtained only while you are using the App, never in the background.</li>
+  <li>Your approximate location is sent to the weather data provider, <strong>MET Norway (the Norwegian Meteorological Institute)</strong>. What is sent: latitude and longitude rounded to two decimal places, and a User-Agent containing the app name and a contact URL. As part of how internet connections work, your device's <strong>IP address also reaches the provider</strong> and is recorded in the provider's access logs (in a data center in Norway). The connection is encrypted (HTTPS) and does not go through our servers. We never receive your location or IP address.</li>
+  <li>The temperature, air pressure and weather obtained are stored <strong>only on your device</strong>, together with your blood pressure record.</li>
+  <li>For air pressure, the App prefers your device's pressure sensor (reading the sensor uses neither the network nor location). Devices without a sensor use the provider's value.</li>
+  <li>If you do not allow location access, the rest of the App, including recording blood pressure, works as before (temperature and weather are not recorded). You can change this permission at any time in your device settings.</li>
+  <li>Source of weather data: MET Norway (<a href="https://api.met.no/doc/License" target="_blank" rel="noopener">License: CC BY 4.0 / NLOD 2.0</a>, <a href="https://developer.yr.no/doc/TermsOfService/" target="_blank" rel="noopener">Terms of Service</a>). The App processes the provider's forecast data before displaying it. The provider does not endorse or guarantee the App.</li>
+</ul>
 
-<h2>7. Children</h2>
+<h2>7. Third-party sharing</h2>
+<p>We do not share or sell collected information to third parties other than as described above (Google AdMob, Firebase / Google Analytics, RevenueCat / Google Play &amp; App Store billing, and the weather data provider MET Norway).</p>
+
+<h2>8. Children</h2>
 <p>The App is not directed at children.</p>
 
-<h2>8. Changes to this policy</h2>
+<h2>9. Changes to this policy</h2>
 <p>We may update this policy as needed to reflect legal requirements or new features. Changes take effect once posted on this page.</p>
 
-<h2>9. Managing Your Subscription</h2>
+<h2>10. Managing Your Subscription</h2>
 <div class="contact">
   To cancel your subscription (stop billing), please use your store's subscription management screen.<br>
   &bull; Google Play: <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a><br>

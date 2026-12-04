@@ -50,6 +50,14 @@
         "@type": "Answer",
         "text": "はい。日本語のほか、英語、ドイツ語、フランス語、スペイン語、イタリア語、ポルトガル語、インドネシア語、韓国語、ロシア語、簡体字中国語、繁体字中国語の12言語に対応しています。端末の言語設定が反映されるほか、設定画面から手動で切り替えることも可能です。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "位置情報を許可しないと使えませんか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。位置情報は気温・気圧・天気の記録にだけ使うもので、許可しなくても血圧・脈拍の記録やグラフ表示は通常どおり使えます。"
+      }
     }
   ]
 }
@@ -126,6 +134,8 @@
     <p>画面下部の<strong>「設定」</strong>タブでは、アプリの動作設定や見た目のカスタマイズ、外部アプリ連携、データの保護・バックアップなど、重要な設定をまとめて行えます。</p>
     <div class="want-tags" aria-label="このページの主な目的">
       <a class="want-tag" href="#settings-standard">・標準線（基準値）を変更したい</a>
+      <a class="want-tag" href="#settings-weather-line">・気温・気圧の標準線を変更したい</a>
+      <a class="want-tag" href="#settings-weather-record">・気温・気圧・天気の記録について知りたい</a>
       <a class="want-tag" href="#settings-skin">・スキン（配色テーマ）を変えたい</a>
       <a class="want-tag" href="#settings-font">・フォントの種類を変更したい</a>
       <a class="want-tag" href="#settings-lang">・言語を切り替えたい</a>
@@ -155,9 +165,30 @@
       </div>
     </div>
 
-    <div class="step-item" id="settings-skin">
+    <div class="step-item" id="settings-weather-line">
       <div class="step-header">
         <span class="step-badge">STEP 2</span>
+        <h3 class="step-title">気温・気圧の標準線（基準値）の設定（PREMIUM）</h3>
+      </div>
+      <p>グラフに気温・気圧を表示するときの破線（標準線）の位置を、設定画面で変更できます。初期値は気温22℃・気圧1013hPaです。標高が高い場所では気圧の標準線を下げると見やすくなります。「デフォルトに戻す」で初期値に戻せます。</p>
+    </div>
+
+    <div class="step-item" id="settings-weather-record">
+      <div class="step-header">
+        <span class="step-badge">STEP 3</span>
+        <h3 class="step-title">気温・気圧・天気の記録について</h3>
+      </div>
+      <p>血圧を保存したときに気温・気圧・天気を記録する仕組みと、位置情報の許可状態を確認できます。気象データはMET Norway（ノルウェー気象研究所）の予報データをもとに、このアプリで加工して表示しています（ライセンス: CC BY 4.0 / NLOD 2.0）。位置情報は、おおよその位置（約1km単位）だけを気象の取得に使います。</p>
+
+      <div class="shot-card" style="max-width: 420px; margin: 16px auto;">
+        <img src="./images/22_settings_weather.png" alt="気温・気圧・天気の記録と標準線の設定画面" width="542" height="1143" loading="lazy">
+        <div class="shot-caption">気温・気圧・天気の記録と標準線の設定項目</div>
+      </div>
+    </div>
+
+    <div class="step-item" id="settings-skin">
+      <div class="step-header">
+        <span class="step-badge">STEP 4</span>
         <h3 class="step-title">スキン（配色テーマ）の変更</h3>
       </div>
       <p>「スキン」項目をタップすると、スキン設定シートが開きます。</p>
@@ -176,7 +207,7 @@
 
     <div class="step-item" id="settings-font">
       <div class="step-header">
-        <span class="step-badge">STEP 3</span>
+        <span class="step-badge">STEP 5</span>
         <h3 class="step-title">フォント・言語の変更</h3>
       </div>
       <ul>
@@ -187,7 +218,7 @@
 
     <div class="step-item" id="settings-backup">
       <div class="step-header">
-        <span class="step-badge">STEP 4</span>
+        <span class="step-badge">STEP 6</span>
         <h3 class="step-title">暗号化バックアップとデータの復元</h3>
       </div>
       <p>大切な健康データを守るため、バックアップ機能が備わっています。</p>
@@ -209,7 +240,7 @@
 
     <div class="step-item" id="settings-premium">
       <div class="step-header">
-        <span class="step-badge">STEP 5</span>
+        <span class="step-badge">STEP 7</span>
         <h3 class="step-title">PREMIUM（プレミアムプラン）について</h3>
       </div>
       <p>アプリ画面右上の「👑 PREMIUM」ボタンから、より充実した健康管理を行えるプレミアムプラン（サブスクリプション）をご利用いただけます。</p>
@@ -217,6 +248,8 @@
         <li><strong>グラフ表示期間の無制限化:</strong> 無料版の2週間から、「1ヶ月」「3ヶ月」「6ヶ月」といった中長期の分析が可能になります。</li>
         <li><strong>データ保存期間の無制限化:</strong> 過去のすべての記録データを消えずに永続保存できます。</li>
         <li><strong>ホーム画面ウィジェットの全開放:</strong> 数値表示・アイコン・グラフなど全5種類のウィジェットをホーム画面に設置できます（無料版は1種類）。</li>
+        <li><strong>気温・気圧・天気のグラフ表示:</strong> 血圧のグラフと日付をそろえて並べて表示できます。</li>
+        <li><strong>「気象との関係」タブ:</strong> 気温や気圧の変化と血圧の傾向を見比べられます。傾向の目安であり、診断や治療の判断に使うものではありません。</li>
         <li><strong>広告の非表示:</strong> すべての広告が表示されなくなります。</li>
       </ul>
     </div>
@@ -232,6 +265,10 @@
       <div class="faq-item">
         <h3 class="faq-q"><span class="faq-q-mark">Q</span> Health Connect連携をオフにすると、過去に同期したデータはどうなりますか？</h3>
         <p class="faq-a">血圧メモ内の連携スイッチをオフにしても、すでにHealth Connectに保存された過去のデータは削除されません。次回以降の自動同期のみが停止します。</p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 位置情報を許可しないと使えませんか？</h3>
+        <p class="faq-a">いいえ。位置情報は気温・気圧・天気の記録にだけ使うもので、許可しなくても血圧・脈拍の記録やグラフ表示は通常どおり使えます。</p>
       </div>
     </div>
   </section>
