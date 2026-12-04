@@ -58,6 +58,14 @@
         "@type": "Answer",
         "text": "はい。設定画面の「バックアップ・データの復元」から暗号化バックアップファイルを作成し、新しい端末で「データを復元」することで安全にデータを引き継げます。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "天気や気温はどこから取得していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "位置情報（おおよその位置）をもとに、MET Norway（ノルウェー気象研究所）の予報データから取得しています。気圧は、端末の気圧センサーの値を使う場合があります。"
+      }
     }
   ]
 }
@@ -138,6 +146,7 @@
       <a class="want-tag" href="./record.html#record-levels">・血圧レベルの色分け（安心〜危険）の意味を知りたい</a>
       <a class="want-tag" href="./record.html#record-reminder">・毎日の測定時間に通知アラームを鳴らしたい</a>
       <a class="want-tag" href="./record.html#record-sync">・Health Connectに血圧データを同期したい</a>
+      <a class="want-tag" href="./record.html#record-weather">・血圧と一緒に天気・気温・気圧も記録したい</a>
       <a class="want-tag" href="./history.html#history-list">・過去の測定結果を一覧で見返したい</a>
       <a class="want-tag" href="./history.html#history-edit">・間違えて入力した日時や数値を修正したい</a>
       <a class="want-tag" href="./history.html#history-delete">・不要な記録データを削除したい</a>
@@ -146,7 +155,9 @@
       <a class="want-tag" href="./graph.html#graph-calendar">・カレンダーヒートマップで月間の状況を俯瞰したい</a>
       <a class="want-tag" href="./graph.html#graph-scatter">・最高血圧と最低血圧のバランス（散布図）を見たい</a>
       <a class="want-tag" href="./graph.html#graph-range">・1日の中での血圧の振れ幅（変動）を確認したい</a>
+      <a class="want-tag" href="./graph.html#graph-relation">・天気や気圧で血圧がどう変わるか見比べたい</a>
       <a class="want-tag" href="./settings.html#settings-standard">・基準値（標準線）を自分好みに変更したい</a>
+      <a class="want-tag" href="./settings.html#settings-weather-line">・気温・気圧の基準値（標準線）を変更したい</a>
       <a class="want-tag" href="./settings.html#settings-skin">・アプリの見た目やスキン配色を変えたい</a>
       <a class="want-tag" href="./settings.html#settings-font">・フォントの種類を変更したい</a>
       <a class="want-tag" href="./settings.html#settings-backup">・機種変更用にデータをバックアップ・復元したい</a>
@@ -165,7 +176,7 @@
             <h3 class="feature-card-title">機能 01: 記録・リマインダー</h3>
           </div>
         </div>
-        <p class="feature-card-desc">最高血圧・最低血圧・脈拍のスムーズな入力、血圧レベル色分け表示、測定リマインダー通知、Health Connect連携同期について解説します。</p>
+        <p class="feature-card-desc">最高血圧・最低血圧・脈拍のスムーズな入力、血圧レベル色分け表示、測定リマインダー通知、Health Connect連携同期、気温・気圧・天気の自動記録について解説します。</p>
         <span class="feature-card-link">使い方を見る ›</span>
       </a>
 
@@ -187,7 +198,7 @@
             <h3 class="feature-card-title">機能 03: グラフで血圧分析</h3>
           </div>
         </div>
-        <p class="feature-card-desc">「まとめて」推移グラフ、「時間帯別（朝・昼・夜）」比較、総合タブの「カレンダーヒートマップ・散布図・日次の振れ幅」の使い方を解説します。</p>
+        <p class="feature-card-desc">「まとめて」推移グラフ、「時間帯別（朝・昼・夜）」比較、総合タブの「カレンダーヒートマップ・散布図・日次の振れ幅」の使い方と、気温・気圧との関係の見比べを解説します。</p>
         <span class="feature-card-link">使い方を見る ›</span>
       </a>
 
@@ -198,7 +209,7 @@
             <h3 class="feature-card-title">機能 04: 設定・バックアップ</h3>
           </div>
         </div>
-        <p class="feature-card-desc">標準線（基準値）の調整、スキン配色・フォント変更、多言語設定、暗号化バックアップとデータの復元方法を解説します。</p>
+        <p class="feature-card-desc">標準線（基準値）の調整、気温・気圧の標準線と気象記録の設定、スキン配色・フォント変更、多言語設定、暗号化バックアップとデータの復元方法を解説します。</p>
         <span class="feature-card-link">使い方を見る ›</span>
       </a>
     </div>
@@ -225,6 +236,11 @@
       <div class="faq-item">
         <h3 class="faq-q"><span class="faq-q-mark">Q</span> 端末が壊れたり機種変更したときにデータは復旧できますか？</h3>
         <p class="faq-a">事前に「設定」タブの「バックアップ・データの復元」から暗号化バックアップファイル（パスワード保護）を出力して保存しておけば、新しい端末で「データを復元」することでいつでもデータを元通りに戻せます。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 天気や気温はどこから取得していますか？</h3>
+        <p class="faq-a">位置情報（おおよその位置）をもとに、MET Norway（ノルウェー気象研究所）の予報データから取得しています。気圧は、端末の気圧センサーの値を使う場合があります。</p>
       </div>
     </div>
   </section>
