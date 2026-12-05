@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>動画の編集（トリム・クロップ） | Shrink 取扱説明書</title>
+<meta name="description" content="圧縮の前に動画を編集する「トリム（長さを切る）」と「クロップ（画面を切り抜く）」の使い方を解説します。再生しながら範囲を指定する方法、比率の選び方、圧縮せずに編集だけを書き出す「編集だけ」の手順。">
+<link rel="canonical" href="https://tya-kaihatsu.com/shrink/manual/edit.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="動画の編集（トリム・クロップ） | Shrink 取扱説明書">
+<meta property="og:description" content="圧縮の前に動画を編集する「トリム（長さを切る）」と「クロップ（画面を切り抜く）」の使い方を解説します。再生しながら範囲を指定する方法、比率の選び方、圧縮せずに編集だけを書き出す「編集だけ」の手順。">
+<meta property="og:url" content="https://tya-kaihatsu.com/shrink/manual/edit.html">
+<meta property="og:image" content="https://tya-kaihatsu.com/shrink/manual/images/15_trim.png">
+<meta property="og:site_name" content="ちゃ開発組">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="ちゃ開発組">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="動画の編集（トリム・クロップ） | Shrink 取扱説明書">
+<meta name="twitter:description" content="圧縮の前に動画を編集する「トリム（長さを切る）」と「クロップ（画面を切り抜く）」の使い方を解説します。再生しながら範囲を指定する方法、比率の選び方、圧縮せずに編集だけを書き出す「編集だけ」の手順。">
+<meta name="twitter:image" content="https://tya-kaihatsu.com/shrink/manual/images/15_trim.png">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "トリムとクロップは同時に使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。圧縮設定画面で「トリム（長さ）」と「クロップ（範囲）」の両方を設定すると、両方の編集を適用した動画が書き出されます。片方だけの設定も可能です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "「編集だけ」と通常の圧縮は何が違いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「編集だけ」は、ファイルサイズを目標サイズに合わせる圧縮を行わず、トリム・クロップの編集だけを適用して書き出す機能です。サイズは変えずに不要な部分だけを切り取りたいときに使います。圧縮したい場合は、プリセットを選んで通常どおり「圧縮開始」をタップしてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "トリム・クロップした動画に位置情報は残りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。トリム・クロップした動画には、元の動画の位置情報（GPS）は引き継がれません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "編集すると元の動画は変わってしまいますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。元の動画は一切変更されません。編集結果は新しい動画として書き出されます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ちゃ開発組",
+      "item": "https://tya-kaihatsu.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shrink",
+      "item": "https://tya-kaihatsu.com/shrink/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "取扱説明書",
+      "item": "https://tya-kaihatsu.com/shrink/manual/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "動画の編集（トリム・クロップ）",
+      "item": "https://tya-kaihatsu.com/shrink/manual/edit.html"
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BM5E3HSSHS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BM5E3HSSHS');
+</script>
+<link rel="stylesheet" href="../../assets/footer.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand-link" href="./index.html">🎬 Shrink <span class="brand-pill">取扱説明書</span></a>
+    <nav class="global-nav" aria-label="取扱説明書メニュー">
+      <a href="./index.html">トップ（目次）</a>
+      <a href="./compress.html">1. 動画の圧縮</a>
+      <a href="./merge.html">2. 動画の結合</a>
+      <a href="./completed.html">3. 保存と再圧縮</a>
+      <a href="./settings.html">4. 設定・PREMIUM</a>
+      <a href="./edit.html" aria-current="page">5. 動画の編集</a>
+      <a href="./widget.html">6. ウィジェット</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-banner">
+  <span class="pill">機能 05</span>
+  <h1>✂️ 動画の編集（トリム・クロップ）</h1>
+  <p>圧縮の前に、動画の要らない部分を切り取る「トリム」と、画面の一部だけを切り抜く「クロップ」の使い方を解説します。圧縮せずに編集だけを書き出すこともできます。</p>
+</div>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="./index.html">取扱説明書トップ</a> <span>&rsaquo;</span> <span>動画の編集（トリム・クロップ）</span>
+  </nav>
+
+  <section class="card-section" aria-labelledby="intro-heading">
+    <h2 id="intro-heading">📖 この画面でできること</h2>
+    <p>動画を選んで圧縮設定画面を開くと、プレビューの下に「トリム（長さ）」と「クロップ（範囲）」のボタンがあります。圧縮の前に編集しておくと、要らない部分を含まない分、仕上がりの画質も良くなります。</p>
+    <div class="want-tags" aria-label="このページの主な目的">
+      <a class="want-tag" href="#edit-trim">・動画の要らない部分をトリムで切り取りたい</a>
+      <a class="want-tag" href="#edit-crop">・画面の一部だけをクロップで切り抜きたい</a>
+      <a class="want-tag" href="#edit-only">・圧縮せずに、編集だけを書き出したい</a>
+    </div>
+
+    <div class="shot-container-2col" style="margin-top: 24px;">
+      <div class="shot-card">
+        <img src="./images/15_trim.png" alt="トリミング画面" width="542" height="1151" loading="lazy">
+        <div class="shot-caption">再生しながら残す範囲を指定できるトリミング画面</div>
+      </div>
+      <div class="shot-card">
+        <img src="./images/16_crop.png" alt="クロップ画面" width="542" height="1151" loading="lazy">
+        <div class="shot-caption">枠を動かして切り抜く範囲と比率を指定できるクロップ画面</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="trim-heading">
+    <h2 id="trim-heading">✂️ トリム（長さを切る）</h2>
+
+    <div class="step-item" id="edit-trim">
+      <div class="step-header">
+        <span class="step-badge">STEP 1</span>
+        <h3 class="step-title">「トリム（長さ）」を開く</h3>
+      </div>
+      <p>圧縮設定画面で「トリム（長さ）」ボタンをタップすると、トリミング画面が開きます。動画は自動で再生されるので、映像を見ながら範囲を決められます。</p>
+    </div>
+
+    <div class="step-item">
+      <div class="step-header">
+        <span class="step-badge">STEP 2</span>
+        <h3 class="step-title">残す範囲を指定する</h3>
+      </div>
+      <p>残したい場面で「今の位置を開始に」「今の位置を終了に」をタップすると、その位置が開始・終了に設定されます。再生位置は「-10 / -1 / -0.1 / +0.1 / +1 / +10」ボタンで細かく移動でき、下部のバーをドラッグして範囲を調整することもできます。</p>
+      <p>開始・終了を設定すると「トリミング後」の長さが表示されるので、仕上がりの長さを確認しながら調整してください。</p>
+    </div>
+
+    <div class="step-item">
+      <div class="step-header">
+        <span class="step-badge">STEP 3</span>
+        <h3 class="step-title">「決定」をタップする</h3>
+      </div>
+      <p>範囲が決まったら「決定」をタップして圧縮設定画面に戻ります。トリムボタンには設定した範囲（例: <code>0:37.6 - 1:18.7</code>）が表示されます。やり直したい場合は「リセット」で元に戻せます。</p>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="crop-heading">
+    <h2 id="crop-heading">🔲 クロップ（画面を切り抜く）</h2>
+
+    <div class="step-item" id="edit-crop">
+      <div class="step-header">
+        <span class="step-badge">STEP 1</span>
+        <h3 class="step-title">「クロップ（範囲）」を開く</h3>
+      </div>
+      <p>圧縮設定画面で「クロップ（範囲）」ボタンをタップすると、クロップ画面が開きます。映像の上に切り抜き枠が表示されます。</p>
+    </div>
+
+    <div class="step-item">
+      <div class="step-header">
+        <span class="step-badge">STEP 2</span>
+        <h3 class="step-title">切り抜く範囲と比率を指定する</h3>
+      </div>
+      <p>枠の四辺にあるバーをドラッグして、切り抜きたい範囲に合わせます。「縦横比」から比率を選ぶと、その比率のまま枠を拡大・縮小できます。</p>
+      <ul>
+        <li><strong>自由:</strong> 比率を固定せず、自由な形に切り抜けます</li>
+        <li><strong>1:1 / 9:16 / 16:9 / 4:3:</strong> SNS投稿など、決まった比率に合わせたいときに便利です</li>
+      </ul>
+      <p>枠の下には、切り抜き後のサイズと元のサイズが表示されます。</p>
+    </div>
+
+    <div class="step-item">
+      <div class="step-header">
+        <span class="step-badge">STEP 3</span>
+        <h3 class="step-title">「決定」をタップする</h3>
+      </div>
+      <p>範囲が決まったら「決定」をタップして圧縮設定画面に戻ります。クロップボタンに「設定中」と表示されます。</p>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="only-heading">
+    <h2 id="only-heading">📤 編集だけ書き出す / 編集して圧縮する</h2>
+
+    <div class="step-item" id="edit-only">
+      <div class="step-header">
+        <span class="step-badge">書き出し</span>
+        <h3 class="step-title">「編集だけ（圧縮しない）」で書き出す</h3>
+      </div>
+      <p>トリム・クロップを設定したら、目標ファイルサイズの先頭にある「編集だけ（圧縮しない）」カードを選んで「編集の書き出し」をタップすると、ファイルサイズは変えずに、編集だけを適用した動画が書き出されます。</p>
+      <p>圧縮もしたい場合は、「編集だけ」ではなく通常のプリセットを選んで「圧縮開始」をタップしてください。設定したトリム・クロップが適用されたうえで、目標サイズに圧縮されます。</p>
+
+      <div class="shot-container-2col" style="margin: 20px 0;">
+        <div class="shot-card">
+          <img src="./images/17_edit_only.png" alt="編集だけカードを選んだ圧縮設定画面" width="542" height="1151" loading="lazy">
+          <div class="shot-caption">トリム・クロップ設定済みの状態で「編集だけ」を選んだ圧縮設定画面</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">📌 位置情報について</div>
+        <p>トリム・クロップした動画には、元の動画の位置情報（GPS）は引き継がれません。撮影場所を共有したくない動画の編集にも向いています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">❓ よくある質問（FAQ）</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> トリムとクロップは同時に使えますか？</h3>
+        <p class="faq-a">はい。「トリム（長さ）」と「クロップ（範囲）」の両方を設定すると、両方の編集を適用した動画が書き出されます。片方だけの設定も可能です。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 「編集だけ」と通常の圧縮は何が違いますか？</h3>
+        <p class="faq-a">「編集だけ」は、ファイルサイズを目標サイズに合わせる圧縮を行わず、トリム・クロップの編集だけを適用して書き出す機能です。サイズは変えずに不要な部分だけを切り取りたいときに使います。圧縮したい場合は、プリセットを選んで通常どおり「圧縮開始」をタップしてください。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> トリム・クロップした動画に位置情報は残りますか？</h3>
+        <p class="faq-a">いいえ。トリム・クロップした動画には、元の動画の位置情報（GPS）は引き継がれません。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 編集すると元の動画は変わってしまいますか？</h3>
+        <p class="faq-a">いいえ。元の動画は一切変更されません。編集結果は新しい動画として書き出されます。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-nav">
+    <a class="page-nav-link" href="./settings.html">
+      <span class="page-nav-sub">&larr; 前の機能</span>
+      <span class="page-nav-title">機能 04: 設定・PREMIUM</span>
+    </a>
+    <a class="page-nav-link next" href="./widget.html">
+      <span class="page-nav-sub">次の機能 &rarr;</span>
+      <span class="page-nav-title">機能 06: ウィジェット</span>
+    </a>
+  </div>
+</main>
+<!-- tya-footer:start -->
+<footer class="tya-footer">
+<div class="tf-inner">
+<div class="tf-brand"><img src="../../assets/profile.jpg" alt="" width="44" height="44"><div><a class="tf-brand-name" href="../../">ちゃ開発組</a><span class="tf-brand-sub">スマホアプリ開発</span></div></div>
+<nav class="tf-cols" aria-label="アプリ一覧">
+<div class="tf-col"><h2>Shrink</h2><ul><li><a href="../../shrink/">アプリ紹介</a></li><li><a href="../../shrink/manual/">取扱説明書</a></li><li><a href="../../shrink/release-notes.html">リリースノート</a></li><li><a href="../../shrink/privacy-policy.html">プライバシーポリシー</a></li></ul></div>
+<div class="tf-col tf-col-apps"><h2>アプリ一覧</h2><ul><li><a href="../../app-report-card/">アプリ成績表</a></li><li><a href="../../blood-pressure-history/">血圧メモ</a></li><li><a href="../../houkaku-compass/">ゆびさすコンパス</a></li><li><a href="../../memonowa/">めものわ</a></li><li><a href="../../monosashi/">モノサシ</a></li><li><a href="../../pet-health-management/">ぺっときろく</a></li><li><a href="../../scroll-capture/">縦長スクショ</a></li><li><a href="../../shrink/">Shrink</a></li><li><a href="../../sutamina-techo/">スタミナ手帳</a></li><li><a href="../../chocohapi/">ちょこハピ</a></li></ul></div>
+<div class="tf-col"><h2>サイト</h2><ul><li><a href="../../">ちゃ開発組トップ</a></li><li><a href="../../privacy-policy.html">サイトのプライバシーポリシー</a></li></ul></div>
+</nav>
+<p class="tf-copy">&copy; <span id="year">2026</span> ちゃ開発組</p>
+</div>
+</footer>
+<!-- tya-footer:end -->
+
+</body>
+</html>

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shrink 取扱説明書（使い方ガイド）— 目標サイズで動画を軽く圧縮・結合</title>
-<meta name="description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、ワンタップ再圧縮の使い方を詳しく解説。">
+<meta name="description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、トリム・クロップ編集、ウィジェット、ワンタップ再圧縮の使い方を詳しく解説。">
 <link rel="canonical" href="https://tya-kaihatsu.com/shrink/manual/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Shrink 取扱説明書（使い方ガイド）— 目標サイズで動画を軽く圧縮・結合">
-<meta property="og:description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、ワンタップ再圧縮の使い方を詳しく解説。">
+<meta property="og:description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、トリム・クロップ編集、ウィジェット、ワンタップ再圧縮の使い方を詳しく解説。">
 <meta property="og:url" content="https://tya-kaihatsu.com/shrink/manual/">
 <meta property="og:image" content="https://tya-kaihatsu.com/shrink/manual/images/02_compress_main.png">
 <meta property="og:site_name" content="ちゃ開発組">
@@ -17,7 +17,7 @@
 <meta name="author" content="ちゃ開発組">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:title" content="Shrink 取扱説明書（使い方ガイド）— 目標サイズで動画を軽く圧縮・結合">
-<meta name="twitter:description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、ワンタップ再圧縮の使い方を詳しく解説。">
+<meta name="twitter:description" content="動画を指定した目標ファイルサイズへ簡単に圧縮・複数動画の結合ができるAndroidアプリ「Shrink」の公式取扱説明書です。メール・LINE・Discord向けプリセット選択、自前プリセットの追加、音声・位置情報削除、結合、トリム・クロップ編集、ウィジェット、ワンタップ再圧縮の使い方を詳しく解説。">
 <meta name="twitter:image" content="https://tya-kaihatsu.com/shrink/manual/images/02_compress_main.png">
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -32,7 +32,7 @@
       "name": "Shrinkは無料で利用できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい、動画の圧縮（各種SNS・メール向けプリセットの利用）、自前プリセットの追加（最大5個まで）、複数動画の結合、音声や位置情報の削除、アルバム保存・共有、データの暗号化バックアップなど、基本機能をすべて無料でご利用いただけます。プリセットを無制限に追加したい方や広告を非表示にしたい方向けにPREMIUMプランもご用意しています。"
+        "text": "はい、動画の圧縮（各種SNS・メール向けプリセットの利用）、自前プリセットの追加（数に上限なし）、複数動画の結合、音声や位置情報の削除、アルバム保存・共有、データの暗号化バックアップなど、基本機能をすべて無料でご利用いただけます。広告を非表示にしたい方向けにPREMIUMプランもご用意しています。"
       }
     },
     {
@@ -108,6 +108,8 @@
       <a href="./merge.html">2. 動画の結合</a>
       <a href="./completed.html">3. 保存と再圧縮</a>
       <a href="./settings.html">4. 設定・PREMIUM</a>
+      <a href="./edit.html">5. 動画の編集</a>
+      <a href="./widget.html">6. ウィジェット</a>
     </nav>
   </div>
 </header>
@@ -115,14 +117,14 @@
 <div class="hero-banner">
   <span class="pill">公式使い方ガイド</span>
   <h1>🎬 Shrink かんたん取扱説明書</h1>
-  <p>目標ファイルサイズを選ぶだけで動画をサクッと軽量化し、複数動画の結合や音声・位置情報の削除も行える「Shrink」の使い方を、機能別・目的別にわかりやすく解説します。</p>
+  <p>目標ファイルサイズを選ぶだけで動画をサクッと軽量化し、複数動画の結合や音声・位置情報の削除、トリム・クロップ編集も行える「Shrink」の使い方を、機能別・目的別にわかりやすく解説します。</p>
 </div>
 
 <main class="container">
   <section class="card-section" aria-labelledby="intro-heading">
     <h2 id="intro-heading">📖 はじめに</h2>
     <p>「Shrink」は、スマートフォンで撮影した高画質動画や長尺動画を、メール添付・LINE・Discord・X（旧Twitter）などの送信制限に合わせて、ワンタップで最適なファイルサイズへ圧縮できる動画ユーティリティアプリです。</p>
-    <p>ビットレートや解像度などの難しい専門知識は不要です。「Gmail（25MB）」「Discord無料版（10MB/25MB）」「LINE（100MB）」などの送信先プリセットを選ぶだけで、自動で最適な画質バランスを計算して高速エンコードします。さらに、複数動画の結合、音声・位置情報の削除、万が一のサイズ超過時のワンタップ再圧縮など、スマートな動画共有を支える機能を備えています。</p>
+    <p>ビットレートや解像度などの難しい専門知識は不要です。「Gmail（25MB）」「Discord無料版（10MB/25MB）」「LINE（100MB）」などの送信先プリセットを選ぶだけで、自動で最適な画質バランスを計算して高速エンコードします。さらに、複数動画の結合、音声・位置情報の削除、万が一のサイズ超過時のワンタップ再圧縮など、スマートな動画共有を支える機能を備えています。さらに、圧縮前に動画を編集できるトリム・クロップや、ホーム画面からすぐ圧縮を始められるウィジェットにも対応しています。</p>
 
     <div class="shot-container-2col" style="margin-top: 24px;">
       <div class="shot-card">
@@ -149,13 +151,18 @@
       <a class="want-tag" href="./merge.html#merge-select">・複数の動画を1つの動画に結合したい</a>
       <a class="want-tag" href="./merge.html#merge-reorder">・結合する動画の順番をドラッグで並び替えたい</a>
       <a class="want-tag" href="./merge.html#merge-preview">・結合前に動画を通しでプレビュー確認したい</a>
+      <a class="want-tag" href="./edit.html#edit-trim">・動画の要らない部分をトリムで切り取りたい</a>
+      <a class="want-tag" href="./edit.html#edit-crop">・画面の一部だけをクロップで切り抜きたい</a>
+      <a class="want-tag" href="./edit.html#edit-only">・圧縮せずに、編集だけを書き出したい</a>
       <a class="want-tag" href="./completed.html#save-album">・圧縮・結合後の動画を端末のアルバムに保存したい</a>
       <a class="want-tag" href="./completed.html#completed-preview">・圧縮後の画質や仕上がりを再生して確認したい</a>
       <a class="want-tag" href="./completed.html#recompress">・目標サイズをわずかに超えたときにワンタップで再圧縮したい</a>
+      <a class="want-tag" href="./widget.html#widget-add">・ホーム画面のウィジェットからすぐ圧縮したい</a>
+      <a class="want-tag" href="./widget.html#widget-preset">・ウィジェットに表示するプリセットを選びたい</a>
       <a class="want-tag" href="./settings.html#settings-skin">・ダークモードやウォームライト（スキン配色）を切り替えたい</a>
       <a class="want-tag" href="./settings.html#settings-font">・文字の大きさを変更して読みやすくしたい</a>
       <a class="want-tag" href="./settings.html#settings-backup">・プリセットなどのデータをバックアップ・復元したい</a>
-      <a class="want-tag" href="./settings.html#settings-premium">・PREMIUMプランで広告を非表示にし、自前プリセットを無制限に追加したい</a>
+      <a class="want-tag" href="./settings.html#settings-premium">・PREMIUMプランで広告を非表示にしたい</a>
     </div>
   </section>
 
@@ -202,7 +209,29 @@
             <h3 class="feature-card-title">機能 04: 設定・PREMIUM</h3>
           </div>
         </div>
-        <p class="feature-card-desc">ダークモード・ウォームライトのスキン切り替え、文字サイズ・言語設定、暗号化バックアップと復元、広告非表示・無制限プリセットのPREMIUMプランを解説します。</p>
+        <p class="feature-card-desc">ダークモード・ウォームライトのスキン切り替え、文字サイズ・言語設定、暗号化バックアップと復元、広告非表示のPREMIUMプランと「無料でPREMIUM」を解説します。</p>
+        <span class="feature-card-link">使い方を見る &rsaquo;</span>
+      </a>
+
+      <a class="feature-card" href="./edit.html">
+        <div class="feature-card-header">
+          <div class="feature-card-icon">✂️</div>
+          <div>
+            <h3 class="feature-card-title">機能 05: 動画の編集（トリム・クロップ）</h3>
+          </div>
+        </div>
+        <p class="feature-card-desc">圧縮の前に、動画の要らない部分を切り取るトリムと、画面の一部だけを切り抜くクロップ。圧縮せずに編集だけを書き出す方法も解説します。</p>
+        <span class="feature-card-link">使い方を見る &rsaquo;</span>
+      </a>
+
+      <a class="feature-card" href="./widget.html">
+        <div class="feature-card-header">
+          <div class="feature-card-icon">🧩</div>
+          <div>
+            <h3 class="feature-card-title">機能 06: ウィジェット</h3>
+          </div>
+        </div>
+        <p class="feature-card-desc">ホーム画面からワンタップで圧縮を始められるウィジェットと、目標サイズのプリセットを選んでそのまま圧縮できるプリセットウィジェットの使い方を解説します。</p>
         <span class="feature-card-link">使い方を見る &rsaquo;</span>
       </a>
     </div>
@@ -223,7 +252,7 @@
 
       <div class="faq-item">
         <h3 class="faq-q"><span class="faq-q-mark">Q</span> 無料版とPREMIUMプランの違いは何ですか？</h3>
-        <p class="faq-a">無料版でも動画の圧縮・結合、音声・位置情報の削除、自前プリセットの追加（最大5個まで）などすべての基本機能を制限なくご利用いただけます。PREMIUMプラン（買い切り）をご購入いただくと、アプリ内の広告が完全に非表示になり、自前プリセットを無制限に追加できるようになります。</p>
+        <p class="faq-a">無料版でも動画の圧縮・結合、音声・位置情報の削除、自前プリセットの追加（数に上限はありません）など基本機能をご利用いただけます。PREMIUMプラン（買い切り）をご購入いただくと、アプリ内の広告が完全に非表示になります。また、動画広告を見ると10時間PREMIUMとして使える「無料でPREMIUM」も用意しています。</p>
       </div>
 
       <div class="faq-item">
