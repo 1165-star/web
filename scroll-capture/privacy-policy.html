@@ -77,7 +77,7 @@
 <main>
 
 <h1>プライバシーポリシー(縦長スクショ)</h1>
-<p class="updated">最終更新日: 2026年11月8日</p>
+<p class="updated">最終更新日: 2026年12月5日</p>
 
 <p>「縦長スクショ」(英語名: Long Shot。以下「本アプリ」)は、開発者(以下「当方」)が提供するAndroid向けアプリです。スクロールする画面を自動でスクロールしながら撮影し、1枚の縦長の画像につなげて保存します。本ポリシーは、本アプリが取得する情報とその取り扱いについて説明します。</p>
 
@@ -86,7 +86,8 @@
   <li>本アプリは、利用者が「撮影開始」または「強制スクロール撮影」を始めたときにだけ、画面のスクリーンショットを取得します。画面に表示されている内容(他のアプリの画面を含む。他の人からのメッセージや口座の情報などが表示されている場合は、それも)が画像に写ります。</li>
   <li>取得した画像のつなぎ合わせ・保存は、すべて<strong>お使いの端末の中だけ</strong>で行います。画像と画面の内容は、<strong>当方のサーバーにも、第三者にも送信されません。</strong>広告や分析にも使いません。</li>
   <li>撮影後、保存の前に、アプリ専用の一時領域に画像を置いてプレビューを表示します。「保存」を選ぶと端末のPictures/ScrollCaptureフォルダに保存し、「キャンセル」を選ぶと一時領域の画像を削除します。</li>
-  <li>本アプリは、画面の文字や画面上の部品(ボタンなど)の内容を読み取りません。取得するのは、撮影した画像だけです。</li>
+  <li>ユーザー補助サービスは、画面の文字や画面上の部品(ボタンなど)の内容を読み取りません。ユーザー補助サービスが取得するのは、撮影した画像だけです。</li>
+  <li>「文字抽出」は、利用者が押したときだけ、撮影した画像から、<strong>お使いの端末の中で</strong>文字を読み取ります。画像と読み取った文字は、文字を読み取るために当方のサーバーにも、第三者にも送信されません。詳しくは、11章と12章をご確認ください。</li>
   <li>保存した画像の取り扱いには、ご注意ください。他の人の情報が写っている場合があります。</li>
 </ul>
 
@@ -119,7 +120,7 @@
 </ul>
 
 <h2>6. 第三者への情報提供</h2>
-<p>上記(Google AdMob、RevenueCat / Google Play の決済処理、Firebase / Googleアナリティクス)以外の目的で、取得した情報を第三者に提供・販売することはありません。撮影した画像と画面の内容は、いかなる第三者にも提供しません。</p>
+<p>上記(Google AdMob、RevenueCat / Google Play の決済処理、Firebase / Googleアナリティクス、Google ML Kit)以外の目的で、取得した情報を第三者に提供・販売することはありません。撮影した画像と画面の内容は、いかなる第三者にも提供しません。</p>
 
 <h2>7. お子様のご利用について</h2>
 <p>本アプリは子供を主な対象としたアプリではありません。</p>
@@ -150,10 +151,18 @@
   <li>オプトアウトの方法: 端末の設定(Android: 設定→プライバシー→広告)から、広告IDの削除またはリセットができます。本アプリをアンインストールすると、端末からの収集は止まります。</li>
 </ul>
 
+<h2>12. 文字抽出(Google ML Kit)</h2>
+<ul>
+  <li>本アプリの「文字抽出」は、Google の ML Kit(文字認識)を使い、撮影した画像から、お使いの端末の中で文字を読み取ります。利用者が押したときだけ動きます。</li>
+  <li>画像と読み取った文字は、文字を読み取るために、当方のサーバーにも、第三者にも送信されません。</li>
+  <li>Google の資料によると、ML Kit は、診断と利用状況の分析のために、次の情報を Google に送ることがあります。端末の情報(メーカー・機種・OSのバージョン)、アプリのパッケージ名とバージョン、インストールごとの識別子、性能の数値(処理時間など)、入力画像の形式と大きさ、エラーコード。</li>
+  <li>詳細は <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit Android data disclosure</a> および <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a> をご確認ください。</li>
+</ul>
+
 <hr class="lang-divider">
 
 <h1>Privacy Policy (Long Shot)</h1>
-<p class="updated">Last updated: November 8, 2026</p>
+<p class="updated">Last updated: December 5, 2026</p>
 
 <p>"Long Shot" (Japanese name: 縦長スクショ; "the App") is an Android app provided by the developer ("we", "us"). It scrolls the screen automatically while capturing it and joins the captures into one tall image. This policy explains what information the App collects and how it is handled.</p>
 
@@ -162,7 +171,8 @@
   <li>The App takes screenshots only when you tap "Start capture". Whatever is shown on the screen appears in the image, including other apps (and, if shown, other people's messages or account information).</li>
   <li>Stitching and saving the captured images happen <strong>only on your device</strong>. Images and screen contents are <strong>never sent to our servers or to any third party</strong>, and are not used for ads or analytics.</li>
   <li>After capturing, before saving, the image is held in the App's private temporary storage and shown as a preview. If you choose "Save", it is saved to the Pictures/ScrollCapture folder on your device; if you choose "Cancel", the temporary image is deleted.</li>
-  <li>The App does not read the text or the elements (such as buttons) on the screen. The only data it takes is the captured image.</li>
+  <li>The Accessibility service does not read the text or the elements (such as buttons) on the screen. The only data it takes is the captured image.</li>
+  <li>"Extract text" reads the text from a captured image <strong>on your device</strong>, only when you tap it. The image and the extracted text are not sent to our servers or to any third party in order to read the text. See sections 11 and 12 for details.</li>
   <li>Please handle saved images with care, as they may show other people's information.</li>
 </ul>
 
@@ -195,7 +205,7 @@
 </ul>
 
 <h2>6. Third-party sharing</h2>
-<p>We do not share or sell collected information to third parties other than as described above (Google AdMob, RevenueCat / Google Play billing, Firebase / Google Analytics). Captured images and screen contents are never shared with any third party.</p>
+<p>We do not share or sell collected information to third parties other than as described above (Google AdMob, RevenueCat / Google Play billing, Firebase / Google Analytics, Google ML Kit). Captured images and screen contents are never shared with any third party.</p>
 
 <h2>7. Children</h2>
 <p>The App is not directed at children.</p>
@@ -224,6 +234,14 @@
   <li>The information collected is usage data (the screens viewed in the App, and use of "Free PREMIUM", a feature that lets you use PREMIUM features for a limited time after watching an ad), device identifiers, and approximate location (country or region level). Captured images and screen contents are not collected.</li>
   <li>The collected information is processed by Google. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> and Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> for details.</li>
   <li>How to opt out: you can delete or reset your advertising ID in your device settings (Android: Settings → Privacy → Ads). Uninstalling the App stops collection from your device.</li>
+</ul>
+
+<h2>12. Extract text (Google ML Kit)</h2>
+<ul>
+  <li>The App's "Extract text" feature uses Google's ML Kit (text recognition) to read the text from a captured image on your device. It runs only when you tap it.</li>
+  <li>The image and the extracted text are not sent to our servers or to any third party in order to read the text.</li>
+  <li>According to Google's documentation, ML Kit may send the following information to Google for diagnostics and usage analytics: device information (manufacturer, model, OS version), the app's package name and version, per-installation identifiers, performance metrics (such as processing time), the input image's format and size, and error codes.</li>
+  <li>See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">ML Kit Android data disclosure</a> and Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> for details.</li>
 </ul>
 
 </main>
