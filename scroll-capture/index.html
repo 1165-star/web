@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>縦長スクショ - LINEもSNSも長い画面を1枚に保存するスクロールスクリーンショットアプリ | ちゃ開発組</title>
-  <meta name="description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、端末内処理で外部送信なし。Android対応。">
+  <meta name="description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、マスク・文字抽出・PDF書き出し、端末内処理で外部送信なし。Android対応。">
   <link rel="canonical" href="https://tya-kaihatsu.com/scroll-capture/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="縦長スクショ - LINEもSNSも長い画面を1枚に保存するスクロールスクリーンショットアプリ | ちゃ開発組">
-  <meta property="og:description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、端末内処理で外部送信なし。Android対応。">
+  <meta property="og:description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、マスク・文字抽出・PDF書き出し、端末内処理で外部送信なし。Android対応。">
   <meta property="og:url" content="https://tya-kaihatsu.com/scroll-capture/">
   <meta property="og:site_name" content="ちゃ開発組">
   <meta property="og:image" content="https://tya-kaihatsu.com/assets/icons/scroll-capture.png">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image:alt" content="縦長スクショのアイコン">
 <meta name="twitter:title" content="縦長スクショ - LINEもSNSも長い画面を1枚に保存するスクロールスクリーンショットアプリ | ちゃ開発組">
-<meta name="twitter:description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、端末内処理で外部送信なし。Android対応。">
+<meta name="twitter:description" content="LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、マスク・文字抽出・PDF書き出し、端末内処理で外部送信なし。Android対応。">
 <meta name="twitter:image" content="https://tya-kaihatsu.com/assets/icons/scroll-capture.png">
 
   <script type="application/ld+json">
@@ -27,7 +27,7 @@
   "@type": "MobileApplication",
   "name": "縦長スクショ",
   "alternateName": "Long Shot",
-  "description": "LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、端末内処理で外部送信なし。",
+  "description": "LINEのトーク、SNSの投稿、Webページ、注文履歴など長い画面を自動スクロールで撮影し、1枚の縦長スクリーンショットに保存するアプリ。動画・広告で止まるページ向けの強制スクロール撮影、保存前プレビューと切り取り、マスク・文字抽出・PDF書き出し、端末内処理で外部送信なし。",
   "url": "https://tya-kaihatsu.com/scroll-capture/",
   "inLanguage": "ja",
   "publisher": {
@@ -46,6 +46,10 @@
   ],
   "featureList": [
     "LINE・SNS・Webページなど長い画面を自動スクロール撮影して1枚の縦長画像に連結",
+    "見せたくない部分をモザイクや黒塗りで隠せるマスク",
+    "画像の中の文字を読み取ってコピーできる文字抽出",
+    "PNG・JPEG・WebP・PDFへの書き出しと、長さでの分割",
+    "ホーム画面のウィジェットとクイック設定のタイル",
     "動画・広告つきのページも止まらず撮影できる強制スクロール撮影",
     "フローティングボタンからボタン1つで撮影開始",
     "保存前プレビューで確認し、必要な部分だけ切り取り可能",
@@ -653,6 +657,10 @@
 
         <div class="specs-grid">
           <span class="spec-item">📜 長い画面を自動スクロールで1枚に連結</span>
+    <span class="spec-item">🙈 見せたくない部分はマスクで隠せる</span>
+    <span class="spec-item">🔤 画像の文字を読み取ってコピー</span>
+    <span class="spec-item">📤 PNG・PDFなど形式を選んで書き出し</span>
+    <span class="spec-item">🧩 ウィジェット・クイック設定タイル対応</span>
           <span class="spec-item">🎬 動画・広告つきのページも止まらず撮影(強制スクロール撮影)</span>
           <span class="spec-item">🔘 フローティングボタンからボタン1つで開始</span>
           <span class="spec-item">👁️ 保存前プレビューと切り取りで失敗なし</span>
@@ -704,7 +712,7 @@
         <li><span class="mark">✓</span><span><strong>ボタン1つで始めて、いつでもやめられる</strong><br>撮影は、フローティングボタンから「撮影開始」または「強制スクロール撮影」を始めたときだけ。撮影中はいつでもキャンセルできます。</span></li>
         <li><span class="mark">✓</span><span><strong>保存前に確認できるから、失敗がない</strong><br>保存の前にプレビューで確認し、必要な部分だけ切り取ってから、保存かキャンセルを選べます。保存先は端末の Pictures/ScrollCapture です。</span></li>
         <li><span class="mark">✓</span><span><strong>画像は端末の外に出ない</strong><br>撮影した画像は、端末の中だけで処理します。外部へ送信しないので、チャットや注文内容などもそのまま保存できます。</span></li>
-        <li><span class="mark">✓</span><span><strong>自分の見やすさに合わせられる</strong><br>ライト・ダークのテーマと、日本語・英語・簡体字中国語・繁体字中国語・韓国語・スペイン語・ポルトガル語・フランス語・ドイツ語・ロシア語・インドネシア語・イタリア語の12言語に対応しています。</span></li>
+        <li><span class="mark">✓</span><span><strong>見せたくない部分は、マスクで隠せる</strong><br>プレビューの「マスク」で、隠したい範囲をドラッグで囲んでモザイクや黒塗りにできます。人に見せる前の、名前や顔などのひと隠しに。</span></li><li><span class="mark">✓</span><span><strong>画像の文字を、読み取ってコピーできる</strong><br>プレビューの「文字抽出」で、撮った画像の中の文字を読み取ってコピーできます。読み取りは端末の中だけで処理し、画像は送信しません。</span></li><li><span class="mark">✓</span><span><strong>書き出しは、形式も分け方も自由</strong><br>プレビューの「書き出し」で、PNG・JPEG・WebP・PDFから形式を選べます。長い画像は、高さで分割して保存することもできます。</span></li><li><span class="mark">✓</span><span><strong>ウィジェットとタイルで、すぐ出せる</strong><br>ホーム画面のウィジェットとクイック設定のタイルから、フローティングボタンの表示・非表示を切り替えられます。</span></li><li><span class="mark">✓</span><span><strong>自分の見やすさに合わせられる</strong><br>ライト・ダークのテーマと、日本語・英語・簡体字中国語・繁体字中国語・韓国語・スペイン語・ポルトガル語・フランス語・ドイツ語・ロシア語・インドネシア語・イタリア語の12言語に対応しています。</span></li>
         <li><span class="mark">✓</span><span><strong>撮影機能は無料のまま制限なし</strong><br>無料で使えます(広告が表示されます)。月額・年額のPREMIUMに登録すると、広告が表示されなくなります。</span></li>
       </ul>
     </section>
