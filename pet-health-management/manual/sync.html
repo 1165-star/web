@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>端末間の同期（家族と共有・QRコード・削除済みの記録） | ぺっときろく 取扱説明書</title>
+<meta name="description" content="ぺっときろくの「端末間の同期」の使い方を解説します。家族の端末との登録（QRコード）、サーバーを経由しない直接同期の手順、記録が食い違ったときの決め方、相手の管理、削除済みの記録の復旧と完全削除。">
+<link rel="canonical" href="https://tya-kaihatsu.com/pet-health-management/manual/sync.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="端末間の同期（家族と共有・QRコード・削除済みの記録） | ぺっときろく 取扱説明書">
+<meta property="og:description" content="ぺっときろくの「端末間の同期」の使い方を解説します。家族の端末との登録（QRコード）、サーバーを経由しない直接同期の手順、記録が食い違ったときの決め方、相手の管理、削除済みの記録の復旧と完全削除。">
+<meta property="og:url" content="https://tya-kaihatsu.com/pet-health-management/manual/sync.html">
+<meta property="og:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/17_species.png">
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "同期にはインターネットが必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。同期は近くの端末同士の直接の通信で行い、当方のサーバーやインターネットは経由しません。Androidでは近距離通信を使うため、同じWi-Fiに接続している必要もありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "同期できる台数に上限はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "台数の上限はありません。登録は直接つなぐ相手とだけ行えばよく、変更は間に入った端末を経由して、ほかの端末にも届きます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "相手に渡したデータは、あとから取り消せますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "取り消せません。共有をやめる・登録解除をしても、相手の端末にすでにコピーされた記録や写真・動画は消えません。相手の端末で消してもらう必要があります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "機種変更でバックアップを復元した端末は、そのまま同期できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "復元した端末は新しい端末として扱われるため、相手とはQRコードで再登録が必要です。再登録すれば、そのまま同期を再開できます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ちゃ開発組",
+      "item": "https://tya-kaihatsu.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ぺっときろく",
+      "item": "https://tya-kaihatsu.com/pet-health-management/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "取扱説明書",
+      "item": "https://tya-kaihatsu.com/pet-health-management/manual/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "端末間の同期（家族と共有・QRコード・削除済みの記録）",
+      "item": "https://tya-kaihatsu.com/pet-health-management/manual/sync.html"
+    }
+  ]
+}
+</script>
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta property="og:site_name" content="ちゃ開発組">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="ちゃ開発組">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="端末間の同期（家族と共有・QRコード・削除済みの記録） | ぺっときろく 取扱説明書">
+<meta name="twitter:description" content="ぺっときろくの「端末間の同期」の使い方を解説します。家族の端末との登録（QRコード）、サーバーを経由しない直接同期の手順、記録が食い違ったときの決め方、相手の管理、削除済みの記録の復旧と完全削除。">
+<meta name="twitter:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/17_species.png">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BM5E3HSSHS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BM5E3HSSHS');
+</script>
+<link rel="stylesheet" href="../../assets/footer.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand-link" href="./index.html">🐾 ぺっときろく <span class="brand-pill">取扱説明書</span></a>
+    <nav class="global-nav" aria-label="取扱説明書メニュー">
+      <a href="./index.html">トップ（目次）</a>
+      <a href="./profile.html">1. 登録とカード背景</a>
+      <a href="./record.html">2. 記録する</a>
+      <a href="./compare.html">3. 記録を見る</a>
+      <a href="./media.html">4. 写真と動画</a>
+      <a href="./notifications.html">5. 予定と通知</a>
+      <a href="./care-settings.html">6. お世話記録設定</a>
+      <a href="./widgets.html">7. ウィジェット</a>
+      <a href="./sync.html" aria-current="page">8. 端末間の同期</a>
+      <a href="./settings.html">9. 設定・PREMIUM</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-banner">
+  <span class="pill">機能 08</span>
+  <h1>端末間の同期</h1>
+  <p>家族など複数の人で、同じペットの記録を合わせる「端末間の同期」の使い方を解説します。</p>
+</div>
+<main class="container">
+  <nav class="breadcrumb" aria-label="パンくず">
+    <a href="../../">ちゃ開発組</a><span>›</span><a href="../">ぺっときろく</a><span>›</span><a href="./index.html">取扱説明書</a><span>›</span><span>端末間の同期</span>
+  </nav>
+  <section class="card-section">
+    <h2>🔄 端末間の同期とは</h2>
+    <p>「端末間の同期」を使うと、家族など複数の人の端末で、同じペットの記録を合わせられます。データは今まで通り各端末の中に保存され、同期のときだけ、近くの端末同士が直接通信して記録を突き合わせます。当方のサーバーやインターネットは経由せず、通信の中身はすべて暗号化されます。</p>
+    <ul>
+      <li>同期は、<strong>両方の端末がPREMIUM</strong>のときに使えます。</li>
+      <li>同期できるのは、<strong>両方の端末でアプリを開いて「端末間の同期」画面を開いている間</strong>だけです。</li>
+      <li>共有するペットは全ペットです（相手ごとにペットを選ぶことはできません）。</li>
+      <li>写真・動画も、記録と一緒に同期されます。</li>
+    </ul>
+  </section>
+  <div class="detail-layout">
+    <figure class="detail-shot">
+      <img src="./images/17_species.png" alt="たくさんのペットのカード">
+      <figcaption>同期すると、全ペットの記録が相手の端末にも揃います</figcaption>
+    </figure>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <h3>STEP 1：相手を追加する（最初の1回だけ）</h3>
+        <p>両方の端末で、設定の「端末間の同期」を開きます。片方の端末でQRコードを表示し、もう片方で読み取ると登録されます（QRコードは短時間で失効します）。</p>
+      </div>
+      <div class="flow-step">
+        <h3>STEP 2：データの扱いを選ぶ</h3>
+        <p>読み取った側の端末で、「この端末のデータを消して、相手のデータだけにする」か「この端末と相手のデータを合わせる」かを選びます。消す場合は、消えるペットと記録の数が表示され、直前に自動でバックアップが取られます。</p>
+      </div>
+      <div class="flow-step">
+        <h3>STEP 3：同期する</h3>
+        <p>相手の一覧から「今すぐ同期」を押します。相手の端末で許可すると同期が始まり、終わるまでは進み具合（何件中何件と、終わるまでの目安の時間）が表示されます。</p>
+      </div>
+    </div>
+  </div>
+  <section class="card-section">
+    <h2>⚖️ 記録が食い違ったとき</h2>
+    <p>同じ記録を両方の端末で別々に編集していた場合は、どちらを残すかを聞かれます。「この端末を残す」「相手を残す」「両方残す」（コピーを別の記録として残す）から選べます。ペットのプロフィールは項目ごとに聞かれます。</p>
+    <p>その場で決めなくても、食い違った記録は「確認待ち」として残り、設定の「端末間の同期」からいつでも決められます。決めた結果は、次の同期で相手に渡ります。データが黙って消えたり、上書きされたりすることはありません。</p>
+  </section>
+  <section class="card-section">
+    <h2>👥 相手の管理と、共有をやめる</h2>
+    <ul>
+      <li><strong>相手の一覧</strong>：表示名の変更、最後に同期した日時の確認、「今すぐ同期」、登録解除ができます。</li>
+      <li><strong>登録解除</strong>：その相手との登録を取り消します。相手の端末には自動では伝わらないため、相手の端末でも登録解除が必要です。端末をなくしたときは、登録解除で以降の同期を止められます。</li>
+      <li><strong>共有をやめる</strong>：この端末の共有グループ参加を取り消し、この端末だけのデータに戻します。記録・写真・動画は消えずに残ります。相手の端末に渡したデータは消えません。</li>
+    </ul>
+  </section>
+  <section class="card-section">
+    <h2>🗑️ 削除済みの記録を戻す・完全に消す</h2>
+    <p>削除した記録は、実際には「削除済み」の印が付いた状態で端末に残っています。設定の「端末間の同期」にある「削除済みの記録」の一覧から、選んで元に戻すことができます（合計容量も表示されます）。</p>
+    <p>一覧からは、記録を完全に消すこともできます。完全に消すのは、その端末だけの操作で、相手の端末には伝わりません。相手の端末に同じ記録が残っている場合は、次の同期でもう一度届くことがあります。</p>
+  </section>
+
+<section class="card-section" id="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">💡 よくある質問（FAQ）</h2>
+    <div class="faq-grid">
+      <article class="faq-card">
+        <h3>Q. 同期にはインターネットが必要ですか？</h3>
+        <p>いいえ。同期は近くの端末同士の直接の通信で行い、当方のサーバーやインターネットは経由しません。Androidでは近距離通信を使うため、同じWi-Fiに接続している必要もありません。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 同期できる台数に上限はありますか？</h3>
+        <p>台数の上限はありません。登録は直接つなぐ相手とだけ行えばよく、変更は間に入った端末を経由して、ほかの端末にも届きます。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 相手に渡したデータは、あとから取り消せますか？</h3>
+        <p>取り消せません。共有をやめる・登録解除をしても、相手の端末にすでにコピーされた記録や写真・動画は消えません。相手の端末で消してもらう必要があります。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 機種変更でバックアップを復元した端末は、そのまま同期できますか？</h3>
+        <p>復元した端末は新しい端末として扱われるため、相手とはQRコードで再登録が必要です。再登録すれば、そのまま同期を再開できます。</p>
+      </article>
+    </div>
+  </section>
+<nav class="pager-nav" aria-label="前後のページ">
+    <a class="pager-link" href="./widgets.html">
+      <span class="dir">← 前のページ</span>
+      <span class="lbl">7. ウィジェット</span>
+    </a>
+    <a class="pager-link" href="./index.html">
+      <span class="dir">目次</span>
+      <span class="lbl">トップ（目次）に戻る</span>
+    </a>
+    <a class="pager-link" href="./settings.html">
+      <span class="dir">次のページ →</span>
+      <span class="lbl">9. 設定・PREMIUM</span>
+    </a>
+  </nav>
+</main>
+<!-- tya-footer:start -->
+<footer class="tya-footer">
+<div class="tf-inner">
+<div class="tf-brand"><img src="../../assets/profile.jpg" alt="" width="44" height="44"><div><a class="tf-brand-name" href="../../">ちゃ開発組</a><span class="tf-brand-sub">スマホアプリ開発</span></div></div>
+<nav class="tf-cols" aria-label="アプリ一覧">
+<div class="tf-col"><h2>ぺっときろく</h2><ul><li><a href="../../pet-health-management/">アプリ紹介</a></li><li><a href="../../pet-health-management/manual/" aria-current="page">取扱説明書</a></li><li><a href="../../pet-health-management/release-notes.html">リリースノート</a></li><li><a href="../../pet-health-management/privacy-policy.html">プライバシーポリシー</a></li></ul></div>
+<div class="tf-col tf-col-apps"><h2>アプリ一覧</h2><ul><li><a href="../../app-report-card/">アプリ成績表</a></li><li><a href="../../blood-pressure-history/">血圧メモ</a></li><li><a href="../../houkaku-compass/">ゆびさすコンパス</a></li><li><a href="../../memonowa/">めものわ</a></li><li><a href="../../monosashi/">モノサシ</a></li><li><a href="../../pet-health-management/">ぺっときろく</a></li><li><a href="../../scroll-capture/">縦長スクショ</a></li><li><a href="../../shrink/">Shrink</a></li><li><a href="../../sutamina-techo/">スタミナ手帳</a></li><li><a href="../../chocohapi/">ちょこハピ</a></li></ul></div>
+<div class="tf-col"><h2>サイト</h2><ul><li><a href="../../">ちゃ開発組トップ</a></li><li><a href="../../privacy-policy.html">サイトのプライバシーポリシー</a></li></ul></div>
+</nav>
+<p class="tf-copy">&copy; <span id="year">2026</span> ちゃ開発組</p>
+</div>
+</footer>
+<!-- tya-footer:end -->
+</body>
+</html>

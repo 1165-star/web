@@ -416,3 +416,30 @@ body {
 .pager-link:hover { border-color: var(--accent); }
 .pager-link .dir { font-size: 11.5px; color: var(--accent); font-weight: 800; }
 .pager-link .lbl { font-size: 14.5px; font-weight: 800; }
+
+/* リスト・表（2026-12 取説刷新で追加） */
+.card-section ul {
+  margin: 0 0 10px;
+  padding-left: 1.3em;
+  font-size: 14px;
+}
+.card-section ul:last-child { margin-bottom: 0; }
+.card-section li { margin-bottom: 6px; }
+.card-section li:last-child { margin-bottom: 0; }
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  margin: 6px 0 4px;
+}
+.spec-table th,
+.spec-table td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.spec-table th {
+  background: var(--surface-sub);
+  font-weight: 800;
+}

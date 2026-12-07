@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ぺっときろく 取扱説明書（使い方ガイド）— ペットの体重・健康・お世話管理</title>
-<meta name="description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定カレンダーをまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
+<meta name="description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定をまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
 <link rel="canonical" href="https://tya-kaihatsu.com/pet-health-management/manual/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="ぺっときろく 取扱説明書（使い方ガイド）— ペットの体重・健康・お世話管理">
-<meta property="og:description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定カレンダーをまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
+<meta property="og:description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定をまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
 <meta property="og:url" content="https://tya-kaihatsu.com/pet-health-management/manual/">
-<meta property="og:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/03_compare.png">
+<meta property="og:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/05_graph.png">
 <link rel="stylesheet" href="./style.css">
 <script type="application/ld+json">
 {
@@ -47,6 +47,38 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "お世話の通知は、設定した通知時刻の2時間前までにその項目の記録が済んでいれば、その回の通知は自動でスキップされ届きません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "家族と記録を共有できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。「端末間の同期」を使うと、家族の端末と記録を直接同期できます。インターネットのサーバーは経由せず、近くの端末同士で通信します。同期は、両方の端末がPREMIUMのときに使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "広告を見るとPREMIUMが使えると聞きました。本当ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。画面右上の「無料」ボタンから広告を見ると、10時間、すべての機能が使えるようになります。PREMIUM（有料プラン）では広告自体が表示されなくなります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "機種変更のとき、データは引き継げますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。設定の「バックアップ・データの復元」から、パスワードで暗号化したバックアップを1つのファイルに作成し、新しい端末で復元できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "間違えて記録したり、消してしまったりしたときは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "記録は、ホームの記録タグや「記録を見る」の一覧から開いて、編集・削除ができます。削除した記録は、設定の「端末間の同期」にある「削除済みの記録」から元に戻すこともできます。"
       }
     }
   ]
@@ -86,8 +118,8 @@
 <meta name="author" content="ちゃ開発組">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:title" content="ぺっときろく 取扱説明書（使い方ガイド）— ペットの体重・健康・お世話管理">
-<meta name="twitter:description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定カレンダーをまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
-<meta name="twitter:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/03_compare.png">
+<meta name="twitter:description" content="複数のペット（犬・猫・フェレット・小動物・鳥・爬虫類など）の体重・ごはん・体調記録・お世話通知・予定をまとめて管理できるアプリ「ぺっときろく」の公式取扱説明書トップページです。">
+<meta name="twitter:image" content="https://tya-kaihatsu.com/pet-health-management/manual/images/05_graph.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BM5E3HSSHS"></script>
 <script>
@@ -104,99 +136,179 @@
     <a class="brand-link" href="./index.html">🐾 ぺっときろく <span class="brand-pill">取扱説明書</span></a>
     <nav class="global-nav" aria-label="取扱説明書メニュー">
       <a href="./index.html" aria-current="page">トップ（目次）</a>
-      <a href="./profile.html">1. プロフィール登録</a>
-      <a href="./care-settings.html">2. お世話記録設定</a>
-      <a href="./compare.html">3. 記録を見る・比較</a>
-      <a href="./notifications.html">4. 通知まとめ</a>
+      <a href="./profile.html">1. 登録とカード背景</a>
+      <a href="./record.html">2. 記録する</a>
+      <a href="./compare.html">3. 記録を見る</a>
+      <a href="./media.html">4. 写真と動画</a>
+      <a href="./notifications.html">5. 予定と通知</a>
+      <a href="./care-settings.html">6. お世話記録設定</a>
+      <a href="./widgets.html">7. ウィジェット</a>
+      <a href="./sync.html">8. 端末間の同期</a>
+      <a href="./settings.html">9. 設定・PREMIUM</a>
     </nav>
   </div>
 </header>
 
 <div class="hero-banner">
   <span class="pill">公式使い方ガイド</span>
-  <h1>🐾 ぺっときろく かんたん取扱説明書</h1>
-  <p>うちの子に合わせてお世話項目をカスタマイズ！機能ごとの詳しい使い方や、やりたいこと別の手順をページごとにわかりやすくまとめています。</p>
+  <h1>🐾 ぺっときろく 取扱説明書</h1>
+  <p>うちの子に合わせて記録項目をカスタマイズできるペット健康管理アプリの使い方を、機能ごとにまとめています。</p>
 </div>
-
 <main class="container">
+  <nav class="breadcrumb" aria-label="パンくず">
+    <a href="../../">ちゃ開発組</a><span>›</span><a href="../">ぺっときろく</a><span>›</span><span>取扱説明書</span>
+  </nav>
   <section class="card-section" aria-labelledby="intro-heading">
     <h2 id="intro-heading">📖 はじめに</h2>
-    <p>「ぺっときろく」は、犬・猫・小動物（フェレット・ハムスター・うさぎ等）・鳥・爬虫類・両生類・魚・昆虫など、複数のペットの体重や健康状態・日々の予定を1つのアプリで記録・共有できる健康管理アプリです。</p>
-    <p>アプリ内の各画面にある小さな「?」マークをタップすると、その場で図解付きのチュートリアルを見ることもできます。各機能の詳しい使い方は、下の「やりたいことから探す」または「機能別ページ一覧」からご覧ください。</p>
+    <p>「ぺっときろく」は、犬・猫・小動物（フェレット・ハムスター・うさぎなど）・鳥・爬虫類・両生類・魚・昆虫など、複数のペットの体重・体調・日々のお世話を、1つのアプリで記録できる健康管理アプリです。</p>
+    <p>画面は下の5つのタブで切り替えます。<strong>ホーム</strong>（今日の記録）／<strong>ペット設定</strong>（ペットの登録・編集）／<strong>記録を見る</strong>（グラフ・カレンダー・一覧）／<strong>通知まとめ</strong>（予定と通知）／<strong>設定</strong>（表示や単位、同期、バックアップなど）。記録したデータは、すべてお使いの端末の中に保存されます。</p>
+    <p>アプリ内の各画面にある小さな「?」マークをタップすると、その部品の使い方を図解付きでその場で確認できます。この取扱説明書では、機能ごとの詳しい手順をページごとにまとめています。</p>
   </section>
 
   <h2 class="section-heading">🔍 やりたいことから探す（目的別インデックス）</h2>
   <nav class="want-nav" aria-label="やりたいことから探す">
     <a class="want-card" href="./profile.html">
       <span class="kicker">やりたいこと 01</span>
-      <span class="title">うちの子を登録・編集したい／体重の単位（g・kg）を変えたい</span>
-      <span class="desc">名前・分類と種類・誕生日の自動年齢計算・マイクロチップ番号・グラム/キログラム切り替え</span>
-      <span class="go">「ペットのプロフィール登録・編集」のページを見る →</span>
+      <span class="title">うちの子を登録したい／カードの背景を変えたい</span>
+      <span class="desc">名前・種類・誕生日の登録、写真の設定、柄・色・写真から選べるカード背景</span>
+      <span class="go">「ペットの登録とカード背景」のページを見る →</span>
     </a>
-    <a class="want-card" href="./care-settings.html">
+    <a class="want-card" href="./record.html">
       <span class="kicker">やりたいこと 02</span>
-      <span class="title">使う記録ボタンだけ並べたい／自分の記録項目を作りたい</span>
-      <span class="desc">記録・バッジ（最大5個）・通知の3列設定、フード・基準体重の登録、「＋記録項目を作成」</span>
-      <span class="go">「お世話記録設定と作成した記録項目」のページを見る →</span>
+      <span class="title">体重やごはんを記録したい</span>
+      <span class="desc">ホームの記録ボタンからワンタップ。ごはん・うんち・水・体温・環境・お世話の記録と、過去の日への記録</span>
+      <span class="go">「記録する」のページを見る →</span>
     </a>
     <a class="want-card" href="./compare.html">
       <span class="kicker">やりたいこと 03</span>
-      <span class="title">複数ペットの予定や体重グラフ・カレンダーを見比べたい</span>
-      <span class="desc">複数ペット同時選択、スケジュール・週間・月間カレンダー、項目別のグラフ・一覧</span>
-      <span class="go">「記録を見る（比較・カレンダー・統計）」のページを見る →</span>
+      <span class="title">変化をグラフで見たい／獣医さんに見せる資料を作りたい</span>
+      <span class="desc">項目ごとのグラフ・カレンダー・一覧、複数ペットの比較、診察用レポート（PDF）</span>
+      <span class="go">「記録を見る」のページを見る →</span>
+    </a>
+    <a class="want-card" href="./media.html">
+      <span class="kicker">やりたいこと 04</span>
+      <span class="title">写真や動画を記録に残したい</span>
+      <span class="desc">アプリ内で撮影して記録に添付。まとめて見る・お気に入り・複数選択・写真の共有</span>
+      <span class="go">「写真と動画」のページを見る →</span>
     </a>
     <a class="want-card" href="./notifications.html">
-      <span class="kicker">やりたいこと 04</span>
-      <span class="title">ごはんやお世話の記録忘れを通知で防ぎたい</span>
-      <span class="desc">お知らせ通知の一括・個別オン/オフ、記録済みなら届かない2時間前判定のお世話通知</span>
-      <span class="go">「通知まとめ（お知らせ通知・お世話の通知）」のページを見る →</span>
+      <span class="kicker">やりたいこと 05</span>
+      <span class="title">通院の予定や、お世話のし忘れを防ぎたい</span>
+      <span class="desc">予定と通知の追加、記録がないときだけ届くお世話の通知、通知まとめの管理</span>
+      <span class="go">「予定と通知」のページを見る →</span>
+    </a>
+    <a class="want-card" href="./care-settings.html">
+      <span class="kicker">やりたいこと 06</span>
+      <span class="title">使う記録ボタンだけ並べたい／自分の記録項目を作りたい</span>
+      <span class="desc">記録・バッジ・通知の3つの切り替え、基準体重・基準体温、フードの登録、記録項目の作成</span>
+      <span class="go">「お世話記録設定」のページを見る →</span>
+    </a>
+    <a class="want-card" href="./widgets.html">
+      <span class="kicker">やりたいこと 07</span>
+      <span class="title">ホーム画面で今日の様子やグラフを見たい</span>
+      <span class="desc">写真ウィジェット・今日の様子ウィジェット（無料）と、グラフウィジェット（PREMIUM）</span>
+      <span class="go">「ウィジェット」のページを見る →</span>
+    </a>
+    <a class="want-card" href="./sync.html">
+      <span class="kicker">やりたいこと 08</span>
+      <span class="title">家族のスマホと記録を合わせたい</span>
+      <span class="desc">QRコードで登録して、近くの端末同士で直接同期。削除した記録を戻す方法も</span>
+      <span class="go">「端末間の同期」のページを見る →</span>
+    </a>
+    <a class="want-card" href="./settings.html">
+      <span class="kicker">やりたいこと 09</span>
+      <span class="title">機種変更に備えたい／PREMIUMについて知りたい</span>
+      <span class="desc">バックアップと復元、テーマ・フォント・単位の設定、無料でPREMIUMの使い方</span>
+      <span class="go">「設定・バックアップ・PREMIUM」のページを見る →</span>
     </a>
   </nav>
 
   <h2 class="section-heading">📱 機能別ページ一覧</h2>
   <div class="feature-index-grid">
     <a class="feature-link-card" href="./profile.html">
-      <div class="thumb"><img src="./images/04_profile.png" alt="ペットのプロフィール画面のサムネイル"></div>
+      <div class="thumb"><img src="./images/01_home_grid.png" alt="ホーム画面（グリッド表示）のサムネイル" loading="lazy"></div>
       <div>
         <span class="brand-pill">機能 01</span>
-        <h3>ペットのプロフィール登録・編集</h3>
-        <p>種類と分類の入力、誕生日から年齢の自動計算、体重の単位（g/kg）、マイクロチップ、旅立った日の設定を解説します。</p>
+        <h3>ペットの登録とカード背景</h3>
+        <p>ペットの登録・編集のしかたと、カードの「…」メニューから変えられるカード背景（柄・単色・写真）を解説します。</p>
         <span class="more">詳しい使い方を見る →</span>
       </div>
     </a>
-
-    <a class="feature-link-card" href="./care-settings.html">
-      <div class="thumb"><img src="./images/02_care_settings.png" alt="お世話記録設定画面のサムネイル" loading="lazy"></div>
+    <a class="feature-link-card" href="./record.html">
+      <div class="thumb"><img src="./images/02_home_wide.png" alt="ホーム画面（ワイド表示）と記録ボタンのサムネイル" loading="lazy"></div>
       <div>
         <span class="brand-pill">機能 02</span>
-        <h3>お世話記録設定と「作成した記録項目」</h3>
-        <p>動物の種類での絞り込み、記録・バッジ・通知の切り替え、基準値やフード登録、独自項目の作成方法を解説します。</p>
+        <h3>記録する</h3>
+        <p>カードをタップして開く記録ボタン、記録の種類ごとの入力項目、過去の日に記録する方法を解説します。</p>
         <span class="more">詳しい使い方を見る →</span>
       </div>
     </a>
-
     <a class="feature-link-card" href="./compare.html">
-      <div class="thumb"><img src="./images/03_compare.png" alt="記録を見るタブのサムネイル" loading="lazy"></div>
+      <div class="thumb"><img src="./images/05_graph.png" alt="記録を見る（グラフ）のサムネイル" loading="lazy"></div>
       <div>
         <span class="brand-pill">機能 03</span>
-        <h3>記録を見る（比較・カレンダー・統計）</h3>
-        <p>複数ペットを選んで予定や記録を並べて比較する方法や、スケジュール・週間・月間の切り替えを解説します。</p>
+        <h3>記録を見る</h3>
+        <p>グラフ・カレンダー・一覧の切り替え、期間の選び方、複数ペットの比較、診察用レポートの作り方を解説します。</p>
         <span class="more">詳しい使い方を見る →</span>
       </div>
     </a>
-
-    <a class="feature-link-card" href="./notifications.html">
-      <div class="thumb"><img src="./images/01_notifications.png" alt="通知まとめタブのサムネイル" loading="lazy"></div>
+    <a class="feature-link-card" href="./media.html">
+      <div class="thumb"><img src="./images/08_gallery.png" alt="写真・動画の一覧のサムネイル" loading="lazy"></div>
       <div>
         <span class="brand-pill">機能 04</span>
-        <h3>通知まとめ（お知らせ通知・お世話の通知）</h3>
-        <p>通知全体のオン/オフ、2時間前までに記録がないときだけ届くお世話通知、新しい通知の追加方法を解説します。</p>
+        <h3>写真と動画</h3>
+        <p>撮影して記録に付ける方法、一覧・カレンダーでの見返し方、写真の共有（メタデータは自動で消去）を解説します。</p>
+        <span class="more">詳しい使い方を見る →</span>
+      </div>
+    </a>
+    <a class="feature-link-card" href="./notifications.html">
+      <div class="thumb"><img src="./images/10_notifications.png" alt="通知まとめのサムネイル" loading="lazy"></div>
+      <div>
+        <span class="brand-pill">機能 05</span>
+        <h3>予定と通知</h3>
+        <p>通知まとめの見方、お世話の通知と予定の追加、繰り返しや通知タイミングの設定を解説します。</p>
+        <span class="more">詳しい使い方を見る →</span>
+      </div>
+    </a>
+    <a class="feature-link-card" href="./care-settings.html">
+      <div class="thumb"><img src="./images/12_care_notification.png" alt="お世話通知を追加する画面のサムネイル" loading="lazy"></div>
+      <div>
+        <span class="brand-pill">機能 06</span>
+        <h3>お世話記録設定</h3>
+        <p>記録・バッジ・通知の切り替え、最初に決める基準やフード登録、自分だけの記録項目の作り方を解説します。</p>
+        <span class="more">詳しい使い方を見る →</span>
+      </div>
+    </a>
+    <a class="feature-link-card" href="./widgets.html">
+      <div class="thumb"><img src="./images/15_widget_free.png" alt="ホーム画面ウィジェットのサムネイル" loading="lazy"></div>
+      <div>
+        <span class="brand-pill">機能 07</span>
+        <h3>ウィジェット</h3>
+        <p>無料の2種類（写真・今日の様子）と、PREMIUMのグラフウィジェットの置き方・設定を解説します。</p>
+        <span class="more">詳しい使い方を見る →</span>
+      </div>
+    </a>
+    <a class="feature-link-card" href="./sync.html">
+      <div class="thumb"><img src="./images/17_species.png" alt="たくさんのペットのカードのサムネイル" loading="lazy"></div>
+      <div>
+        <span class="brand-pill">機能 08</span>
+        <h3>端末間の同期</h3>
+        <p>家族の端末との登録（QRコード）・同期のしかた、記録が食い違ったときの決め方、削除済みの記録の復旧を解説します。</p>
+        <span class="more">詳しい使い方を見る →</span>
+      </div>
+    </a>
+    <a class="feature-link-card" href="./settings.html">
+      <div class="thumb"><img src="./images/01_home_grid.png" alt="ホーム画面のサムネイル" loading="lazy"></div>
+      <div>
+        <span class="brand-pill">機能 09</span>
+        <h3>設定・バックアップ・PREMIUM</h3>
+        <p>テーマ・フォント・言語・単位の設定、バックアップと復元、PREMIUMの内容と「無料でPREMIUM」を解説します。</p>
         <span class="more">詳しい使い方を見る →</span>
       </div>
     </a>
   </div>
 
-  <section class="card-section" id="faq" aria-labelledby="faq-heading">
+<section class="card-section" id="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading">💡 よくある質問（FAQ）</h2>
     <div class="faq-grid">
       <article class="faq-card">
@@ -214,6 +326,22 @@
       <article class="faq-card">
         <h3>Q. すでにお世話を記録した日にも通知は届きますか？</h3>
         <p>「<a href="./notifications.html">お世話の通知</a>」は、設定した通知時刻の2時間前までにその項目の記録が済んでいれば、その回の通知は自動でスキップされます。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 家族と記録を共有できますか？</h3>
+        <p>はい。「<a href="./sync.html">端末間の同期</a>」で、家族の端末と記録を直接同期できます。サーバーは経由しません。同期は両方の端末がPREMIUMのときに使えます。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 広告を見るとPREMIUMが使えると聞きました。本当ですか？</h3>
+        <p>はい。画面右上の「無料」ボタンから広告を見ると、10時間、すべての機能が使えます。詳しくは「<a href="./settings.html">設定・バックアップ・PREMIUM</a>」をご覧ください。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 機種変更のとき、データは引き継げますか？</h3>
+        <p>はい。設定の「バックアップ・データの復元」からパスワードで暗号化したバックアップを作成し、新しい端末で復元できます。</p>
+      </article>
+      <article class="faq-card">
+        <h3>Q. 間違えて記録したり、消してしまったりしたときは？</h3>
+        <p>記録はホームの記録タグや「記録を見る」の一覧から編集・削除できます。削除した記録は、設定の「端末間の同期」にある「削除済みの記録」から元に戻すこともできます。</p>
       </article>
     </div>
   </section>
