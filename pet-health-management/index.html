@@ -436,66 +436,8 @@
     .faq-more { margin: 12px 0 0; font-size: 0.86rem; }
     .faq-more a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .faq-more a:hover { text-decoration: underline; }
-    .store-gallery {
-      max-width: 100%;
-      margin: 0 0 36px;
-      text-align: left;
-    }
-    @media (min-width: 768px) {
-      .store-gallery {
-        margin: 0 0 44px;
-      }
-    }
-    .gallery-heading-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 8px;
-      margin-bottom: 14px;
-    }
-    .gallery-heading-wrap h2 {
-      margin: 0;
-      padding: 0;
-      border-bottom: none;
-      font-size: 1.15rem;
-      font-weight: 800;
-    }
-    .gallery-hint {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .gallery-list {
-      padding: 4px 2px 14px;
-      gap: 10px;
-    }
-    @media (min-width: 768px) {
-      .gallery-list {
-        padding: 4px 4px 16px;
-        gap: 14px;
-      }
-    }
-    .gallery-thumb {
-      border-radius: 10px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .gallery-thumb:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-hover);
-    }
-    .gallery-thumb img {
-      height: 140px;
-    }
-    @media (min-width: 768px) {
-      .gallery-thumb {
-        border-radius: 12px;
-      }
-      .gallery-thumb img {
-        height: 200px;
-      }
-    }
   </style>
+<link rel="stylesheet" href="../assets/gallery.css">
 <link rel="stylesheet" href="../assets/footer.css">
 </head>
 <body>
@@ -634,5 +576,6 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script src="../assets/gallery.js" defer></script>
 </body>
 </html>
