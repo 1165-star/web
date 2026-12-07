@@ -18,7 +18,7 @@
         if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
         e.preventDefault();
         var f = document.createElement('iframe');
-        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
         f.title = a.getAttribute('aria-label') || '動画';
         f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
         f.allowFullscreen = true;
