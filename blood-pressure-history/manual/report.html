@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レポートタブとPDF出力（医師向けレポート・血圧表） | 血圧メモ 取扱説明書</title>
+<meta name="description" content="血圧メモの「レポート」タブの使い方を解説します。期間ごとの集計、朝と夜の比較、血圧レベルの内訳の見方と、医師向けレポート・血圧表のPDF保存・共有・印刷、A4プレビューの確認方法。">
+<link rel="canonical" href="https://tya-kaihatsu.com/blood-pressure-history/manual/report.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="レポートタブとPDF出力（医師向けレポート・血圧表） | 血圧メモ 取扱説明書">
+<meta property="og:description" content="血圧メモの「レポート」タブの使い方を解説します。期間ごとの集計、朝と夜の比較、血圧レベルの内訳の見方と、医師向けレポート・血圧表のPDF保存・共有・印刷、A4プレビューの確認方法。">
+<meta property="og:url" content="https://tya-kaihatsu.com/blood-pressure-history/manual/report.html">
+<!-- og:image は反映時にレポート画面の画像へ差し替える -->
+<meta property="og:image" content="https://tya-kaihatsu.com/blood-pressure-history/manual/images/06_graph_summary.png">
+<meta property="og:site_name" content="ちゃ開発組">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="ちゃ開発組">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:title" content="レポートタブとPDF出力（医師向けレポート・血圧表） | 血圧メモ 取扱説明書">
+<meta name="twitter:description" content="血圧メモの「レポート」タブの使い方を解説します。期間ごとの集計、朝と夜の比較、血圧レベルの内訳の見方と、医師向けレポート・血圧表のPDF保存・共有・印刷、A4プレビューの確認方法。">
+<meta name="twitter:image" content="https://tya-kaihatsu.com/blood-pressure-history/manual/images/06_graph_summary.png">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="./style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "レポートタブでは何が見られますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "選んだ期間（7日間・30日間・90日間・全期間）の記録について、件数や平均・最高値・最低値の集計、朝と夜の平均の比較、血圧レベルの内訳（件数と割合）が見られます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "医師向けレポートと血圧表はどう違いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "医師向けレポートは、期間の集計・時間帯別の平均・レベルの内訳・推移のグラフ・記録の一覧を1つにまとめた資料です。血圧表は、日ごとに朝・昼・夜の測定値を1行に並べた表です。どちらもPDFで保存・共有・印刷できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PDFの内容は出力前に確認できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。「PDFで出力」から種類を選ぶと、A4サイズのプレビューが表示されます。「前のページ」「次のページ」で全ページを確認してから、保存・共有や印刷ができます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "服薬したかどうかはレポートやPDFにも表示されますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "記録時に「服薬した」にチェックを付けた測定は、一覧や日別詳細に服薬バッジが表示されます。PDFの記録の一覧や血圧表でも、服薬した測定には「✓」が付きます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ちゃ開発組",
+      "item": "https://tya-kaihatsu.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "血圧メモ",
+      "item": "https://tya-kaihatsu.com/blood-pressure-history/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "取扱説明書",
+      "item": "https://tya-kaihatsu.com/blood-pressure-history/manual/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "レポートタブとPDF出力",
+      "item": "https://tya-kaihatsu.com/blood-pressure-history/manual/report.html"
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BM5E3HSSHS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BM5E3HSSHS');
+</script>
+<link rel="stylesheet" href="../../assets/footer.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand-link" href="./index.html">❤️ 血圧メモ <span class="brand-pill">取扱説明書</span></a>
+    <nav class="global-nav" aria-label="取扱説明書メニュー">
+      <a href="./index.html">トップ（目次）</a>
+      <a href="./record.html">1. 記録・リマインダー</a>
+      <a href="./history.html">2. 記録一覧・編集</a>
+      <a href="./graph.html">3. グラフ分析</a>
+      <a href="./report.html" aria-current="page">4. レポート・PDF出力</a>
+      <a href="./settings.html">5. 設定・バックアップ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero-banner">
+  <span class="pill">機能 04</span>
+  <h1>📄 レポートタブとPDF出力</h1>
+  <p>
+    記録した血圧を期間ごとにまとめて見返し、医師向けレポートや血圧表としてPDFで保存・共有・印刷する方法を解説します。
+  </p>
+</div>
+
+<main class="container">
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="./index.html">取扱説明書トップ</a> <span>›</span> <span>レポートタブとPDF出力</span>
+  </nav>
+
+  <section class="card-section" aria-labelledby="intro-heading">
+    <h2 id="intro-heading">📖 はじめに（この画面でできること）</h2>
+    <p>
+      画面下部の<strong>「レポート」</strong>タブでは、これまでの記録を期間ごとに集計して見返せます。
+    </p>
+    <p>
+      集計や朝と夜の比較、血圧レベルの内訳を確認できるほか、内容をPDFにまとめて保存・共有・印刷もできます。
+    </p>
+    <p>
+      画面上部の切り替えで、「PDFで出力」「集計」「朝と夜の比較」「血圧レベルの内訳」を選べます。
+      最初に開くのは「PDFで出力」です。
+    </p>
+    <div class="want-tags" aria-label="このページの主な目的">
+      <a class="want-tag" href="#report-period">・期間を切り替えて集計を見たい</a>
+      <a class="want-tag" href="#report-morning-night">・朝と夜の平均を比べたい</a>
+      <a class="want-tag" href="#report-levels">・血圧レベルの内訳を確認したい</a>
+      <a class="want-tag" href="#report-pdf">・医師向けレポートや血圧表をPDFで出したい</a>
+      <a class="want-tag" href="#report-preview">・PDFのプレビューを確認したい</a>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="steps-heading">
+    <h2 id="steps-heading">🛠️ 詳しい操作手順と画面の見方</h2>
+
+    <div class="step-item" id="report-period">
+      <div class="step-header">
+        <span class="step-badge">STEP 1</span>
+        <h3 class="step-title">期間を切り替えて集計を見る</h3>
+      </div>
+      <p>
+        切り替えボタンの下で、集計する期間を選べます。
+      </p>
+      <ul>
+        <li><strong>7日間:</strong> 直近1週間の記録を集計します。</li>
+        <li><strong>30日間:</strong> 直近1か月の記録を集計します。</li>
+        <li><strong>90日間:</strong> 直近3か月の記録を集計します。</li>
+        <li><strong>全期間:</strong> 保存されているすべての記録を集計します。</li>
+      </ul>
+      <p>
+        選んだ期間の日付の範囲も表示されます。
+      </p>
+      <p>
+        「集計」には、その期間の記録の件数と日数が表示されます。
+      </p>
+      <p>
+        あわせて、最高血圧・最低血圧・脈拍それぞれの平均、最高値、最低値を確認できます。
+      </p>
+
+      <!-- 反映時: レポート画面のスクリーンショットをここへ差し込む（例: ./images/23_report_main.png） -->
+    </div>
+
+    <div class="step-item" id="report-morning-night">
+      <div class="step-header">
+        <span class="step-badge">STEP 2</span>
+        <h3 class="step-title">朝と夜の比較を見る</h3>
+      </div>
+      <p>
+        「朝と夜の比較」では、朝・昼・夜それぞれに測った記録の平均を並べて確認できます。
+      </p>
+      <p>
+        朝の平均が夜の平均と比べてどれくらい違うかも、最高血圧と最低血圧それぞれで表示されます。
+      </p>
+      <p>
+        朝と夜の両方の記録がある期間で、比較が表示されます。
+      </p>
+      <div class="callout">
+        <div class="callout-title">💡 時間帯の分け方</div>
+        朝は4時〜10時台、夜は17時〜3時台の記録で集計します。
+        昼は11時〜16時台の記録です。
+      </div>
+    </div>
+
+    <div class="step-item" id="report-levels">
+      <div class="step-header">
+        <span class="step-badge">STEP 3</span>
+        <h3 class="step-title">血圧レベルの内訳を見る</h3>
+      </div>
+      <p>
+        「血圧レベルの内訳」では、期間内の記録が4段階のレベルのどれに当てはまるかを、件数と割合で確認できます。
+      </p>
+      <ul>
+        <li><span class="level-badge safe">問題なし・安心（緑）</span></li>
+        <li><span class="level-badge caution">注意（黄）</span></li>
+        <li><span class="level-badge warning">危険度高め（橙）</span></li>
+        <li><span class="level-badge danger">危険・要対応（赤）</span></li>
+      </ul>
+      <p>
+        レベルの判定は、設定画面の「標準線（基準値）」をもとに行われます。
+      </p>
+      <p>
+        基準値を変更すると、内訳も新しい基準で計算し直されます。
+      </p>
+    </div>
+
+    <div class="step-item" id="report-pdf">
+      <div class="step-header">
+        <span class="step-badge">STEP 4</span>
+        <h3 class="step-title">PDFで出力する（医師向けレポート・血圧表）</h3>
+      </div>
+      <p>
+        「PDFで出力」では、選んだ期間の記録を2種類の形式でPDFにまとめられます。
+      </p>
+      <ul>
+        <li><strong>医師向けレポート:</strong> 期間の集計、時間帯別の平均、レベルの内訳、推移のグラフ、記録の一覧を1つにまとめた資料です。</li>
+        <li><strong>血圧表:</strong> 日ごとに、朝・昼・夜の測定値を1行に並べた表です。紙の血圧手帳のような形式で見返せます。</li>
+      </ul>
+      <p>
+        記録時に「服薬した」にチェックを付けた測定には、PDF上でも「✓」が付きます。
+      </p>
+      <p>
+        PDFには、お名前の欄と、単位（血圧 mmHg／脈拍 回/分）の注記も入ります。
+      </p>
+    </div>
+
+    <div class="step-item" id="report-preview">
+      <div class="step-header">
+        <span class="step-badge">STEP 5</span>
+        <h3 class="step-title">A4プレビューを確認して保存・共有・印刷する</h3>
+      </div>
+      <p>
+        出力する種類を選ぶと、PDFの内容がA4サイズのプレビューで表示されます。
+      </p>
+      <p>
+        ページが複数ある場合は、「前のページ」「次のページ」で全ページを確認できます。
+      </p>
+      <ul>
+        <li><strong>PDFを保存・共有:</strong> PDFファイルを端末に保存したり、ほかのアプリへ共有したりできます。</li>
+        <li><strong>印刷:</strong> プリンターでそのまま印刷できます。</li>
+      </ul>
+      <p>
+        受診のときに紙で渡したい場合は印刷を、ファイルで送りたい場合は保存・共有をお使いください。
+      </p>
+
+      <!-- 反映時: A4プレビューのスクリーンショットをここへ差し込む（例: ./images/24_report_pdf.png） -->
+
+      <div class="callout">
+        <div class="callout-title">💡 レポートの位置づけ</div>
+        レポートや血圧表は、日々の記録をまとめた資料です。
+        診断や治療の判断に使うものではありません。
+        数値について気になることがあれば、医師にご相談ください。
+      </div>
+    </div>
+  </section>
+
+  <section class="card-section" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">❓ レポート・PDFについてのよくある質問</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 朝と夜の比較が表示されません</h3>
+        <p class="faq-a">
+          朝と夜の両方の記録がある期間で比較が表示されます。
+          期間を長くするか、朝と夜の両方で記録してみてください。
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 医師向けレポートと血圧表はどちらを使えばいいですか？</h3>
+        <p class="faq-a">
+          集計やグラフまでまとめて見せたいときは医師向けレポートが向いています。
+          日ごとの数値を表で見返したいときは血圧表が向いています。
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-q"><span class="faq-q-mark">Q</span> 服薬したかどうかはPDFにも表示されますか？</h3>
+        <p class="faq-a">
+          はい。
+          記録時に「服薬した」にチェックを付けた測定には、PDFの記録の一覧や血圧表で「✓」が付きます。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-nav">
+    <a class="page-nav-link" href="./graph.html">
+      <span class="page-nav-sub">前の機能へ</span>
+      <span class="page-nav-title">‹ 機能 03: グラフ分析</span>
+    </a>
+    <a class="page-nav-link next" href="./settings.html">
+      <span class="page-nav-sub">次の機能へ</span>
+      <span class="page-nav-title">機能 05: 設定・バックアップ ›</span>
+    </a>
+  </div>
+</main>
+
+<!-- tya-footer:start -->
+<footer class="tya-footer">
+<div class="tf-inner">
+<div class="tf-brand"><img src="../../assets/profile.jpg" alt="" width="44" height="44"><div><a class="tf-brand-name" href="../../">ちゃ開発組</a><span class="tf-brand-sub">スマホアプリ開発</span></div></div>
+<nav class="tf-cols" aria-label="アプリ一覧">
+<div class="tf-col"><h2>血圧メモ</h2><ul><li><a href="../../blood-pressure-history/">アプリ紹介</a></li><li><a href="../../blood-pressure-history/manual/">取扱説明書</a></li><li><a href="../../blood-pressure-history/release-notes.html">リリースノート</a></li><li><a href="../../blood-pressure-history/privacy-policy.html">プライバシーポリシー</a></li></ul></div>
+<div class="tf-col tf-col-apps"><h2>アプリ一覧</h2><ul><li><a href="../../app-report-card/">アプリ成績表</a></li><li><a href="../../blood-pressure-history/">血圧メモ</a></li><li><a href="../../houkaku-compass/">ゆびさすコンパス</a></li><li><a href="../../memonowa/">めものわ</a></li><li><a href="../../monosashi/">モノサシ</a></li><li><a href="../../pet-health-management/">ぺっときろく</a></li><li><a href="../../scroll-capture/">縦長スクショ</a></li><li><a href="../../shrink/">Shrink</a></li><li><a href="../../sutamina-techo/">スタミナ手帳</a></li><li><a href="../../chocohapi/">ちょこハピ</a></li></ul></div>
+<div class="tf-col"><h2>サイト</h2><ul><li><a href="../../">ちゃ開発組トップ</a></li><li><a href="../../privacy-policy.html">サイトのプライバシーポリシー</a></li></ul></div>
+</nav>
+<p class="tf-copy">&copy; <span id="year">2026</span> ちゃ開発組</p>
+</div>
+</footer>
+<!-- tya-footer:end -->
+</body>
+</html>

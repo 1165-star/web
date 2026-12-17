@@ -121,7 +121,8 @@
       <a href="./record.html" aria-current="page">1. 記録・リマインダー</a>
       <a href="./history.html">2. 記録一覧・編集</a>
       <a href="./graph.html">3. グラフ分析</a>
-      <a href="./settings.html">4. 設定・バックアップ</a>
+      <a href="./report.html">4. レポート・PDF出力</a>
+      <a href="./settings.html">5. 設定・バックアップ</a>
     </nav>
   </div>
 </header>
@@ -142,6 +143,7 @@
     <p>「記録」タブは、アプリ起動時に最初に表示されるメイン画面です。血圧計で測った数値をダイヤル（ホイール）でスムーズに選び、ワンタップで保存できます。</p>
     <div class="want-tags" aria-label="このページの主な目的">
       <a class="want-tag" href="#record-basic">・血圧と脈拍を入力して保存したい</a>
+      <a class="want-tag" href="#record-medication">・服薬したチェックを付けたい</a>
       <a class="want-tag" href="#record-levels">・血圧レベルの色分けルールを知りたい</a>
       <a class="want-tag" href="#record-reminder">・測定リマインダーを設定したい</a>
       <a class="want-tag" href="#record-weather">・天気・気温・気圧も一緒に記録したい</a>
@@ -162,9 +164,16 @@
         <li><strong>最高血圧（必須）:</strong> 収縮期血圧（上）を入力します。</li>
         <li><strong>最低血圧（必須）:</strong> 拡張期血圧（下）を入力します。</li>
         <li><strong>脈拍（任意）:</strong> 項目名「脈拍を記録」の左のチェックボックスで、記録する／しないを切り替えます。チェックが入っているときだけ、1分間あたりの脈拍数（bpm）を保存します。測定していない場合は、チェックを外してください（列が暗くなり、単位が「記録しない」に変わります）。暗くなった列をタップすると、チェックが入って有効に戻ります。</li>
-        <li><strong>メモ（任意）:</strong> 「朝食前」「散歩後」「薬服用後」など、測定時の状況や体調を自由に入力できます。</li>
+        <li><strong>メモ（任意）:</strong> 入力欄には「メモ(任意) 例:朝食前・散歩後 など」と表示されます。「朝食前」「散歩後」など、測定時の状況や体調を自由に入力できます。</li>
+        <li><strong>服薬した（任意）:</strong> 薬を飲んだあとの測定なら、「服薬した」にチェックを付けられます。付けなくても保存できます。</li>
       </ul>
       <p>入力内容を確認したら、画面中央の<strong>「この記録を保存」</strong>ボタンを押すと、即座にローカルデータベースに記録されます。</p>
+
+      <div id="record-medication">
+        <p>「服薬した」にチェックを付けて保存すると、その記録には服薬バッジが表示されます。</p>
+        <p>バッジは「一覧」タブの記録カードと、日別詳細の両方で確認できます。</p>
+        <p>あとから付け忘れに気づいた場合は、「一覧」タブで記録をタップして編集画面から変更できます。</p>
+      </div>
 
       <div class="shot-container shot-container-2col">
         <div class="shot-card">
