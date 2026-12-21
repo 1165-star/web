@@ -34,6 +34,8 @@
     "name": "ちゃ開発組",
     "url": "https://tya-kaihatsu.com/"
   },
+  "operatingSystem": "Android",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.kaifazucha.pettokiroku&referrer=utm_source%3Dofficial",
   "@id": "https://tya-kaihatsu.com/pet-health-management/#app",
   "applicationCategory": "LifestyleApplication",
   "applicationSubCategory": "ペット / 健康管理・記録",
@@ -92,6 +94,7 @@
   <link rel="icon" href="../favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/gallery.css">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BM5E3HSSHS"></script>
@@ -216,8 +219,22 @@
       }
     }
 
+    .title-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    @media (min-width: 768px) {
+      .title-row {
+        justify-content: flex-start;
+      }
+    }
+
     .app-title-group h1 {
-      margin: 0 0 6px;
+      margin: 0;
       font-size: 1.6rem;
       font-weight: 800;
       color: var(--fg);
@@ -226,6 +243,46 @@
     @media (min-width: 768px) {
       .app-title-group h1 {
         font-size: 1.75rem;
+      }
+    }
+
+    .title-manual-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      box-sizing: border-box;
+      background: #f08c00;
+      color: #fff;
+      padding: 12px 20px;
+      margin: 4px 0 10px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(240, 140, 0, 0.4);
+    }
+    .title-manual-link svg {
+      width: 1.2em;
+      height: 1.2em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .title-manual-link:hover {
+      background: #d97f00;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(240, 140, 0, 0.5);
+    }
+    @media (min-width: 768px) {
+      .title-manual-link {
+        width: auto;
+        display: inline-flex;
+        padding: 10px 24px;
       }
     }
 
@@ -247,13 +304,14 @@
       align-items: center;
       gap: 4px;
       padding: 2px 8px;
-      border: 1px solid #d97706;
+      border: 1px solid var(--accent);
       border-radius: 999px;
-      color: #d97706;
+      color: var(--accent);
       font-size: 0.72rem;
       font-weight: 700;
-      background: rgba(217, 119, 6, 0.1);
+      background: var(--accent-soft);
     }
+    .store-badge svg { width: 12px; height: 12px; }
 
     .tag-badge {
       display: none;
@@ -277,47 +335,171 @@
       color: var(--muted);
       font-size: 0.92rem;
       line-height: 1.6;
-      margin: 12px 0 0;
+      margin: 12px 0 16px;
     }
     @media (min-width: 768px) {
       .app-lead-desc {
         font-size: 0.95rem;
-        margin: 14px 0 0;
+        margin: 14px 0 20px;
       }
     }
 
-    /* アプリの特長ハイライトチップ：スマホでは非表示、PCでのみ右カラムに表示 */
-    .hero-right-specs {
+    /* アプリの特長ハイライトチップ：スマホでは非表示、PCでのみ表示 */
+    .specs-grid {
       display: none;
     }
     @media (min-width: 768px) {
-      .hero-right-specs {
+      .specs-grid {
         display: flex;
-        flex-direction: column;
-        gap: 10px;
-        background: var(--bg);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 20px;
-      }
-      .specs-title {
-        font-size: 0.85rem;
-        font-weight: 700;
-        color: var(--muted);
-        margin: 0 0 4px;
-      }
-      .specs-list {
-        display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
         gap: 8px;
+        margin-bottom: 24px;
+        justify-content: flex-start;
       }
-      .spec-item {
+    }
+    .spec-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      color: var(--fg);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    /* Google Play ダウンロードボタン */
+    .store-cta-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    @media (min-width: 768px) {
+      .store-cta-wrap {
+        justify-content: flex-start;
+      }
+    }
+    .store-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 24px;
+      border-radius: 14px;
+      background: var(--fg);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .store-cta-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+    }
+    .store-cta-btn svg {
+      width: 26px;
+      height: 26px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+    .store-cta-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      text-align: left;
+    }
+    .store-cta-small {
+      font-size: 0.68rem;
+      opacity: 0.8;
+      font-weight: 400;
+    }
+
+    /* ヒーロー右側：PCでのみフィーチャーグラフィックを表示 */
+    .hero-right {
+      display: none;
+    }
+    @media (min-width: 768px) {
+      .hero-right {
         display: flex;
+        justify-content: center;
         align-items: center;
-        gap: 8px;
-        font-size: 0.82rem;
-        color: var(--fg);
-        font-weight: 500;
+      }
+      .hero-banner-preview {
+        width: 100%;
+        max-width: 440px;
+        height: auto;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow-card);
+        display: block;
+        transition: transform 0.3s ease;
+      }
+      .hero-banner-side:hover .hero-banner-preview {
+        transform: scale(1.02);
+      }
+    }
+
+    /* スクリーンショットギャラリー */
+    .store-gallery {
+      max-width: 100%;
+      margin: 0 0 36px;
+      text-align: left;
+    }
+    @media (min-width: 768px) {
+      .store-gallery {
+        margin: 0 0 44px;
+      }
+    }
+    .gallery-heading-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    .gallery-heading-wrap h2 {
+      margin: 0;
+      padding: 0;
+      border-bottom: none;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+    .gallery-hint {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .gallery-list {
+      padding: 4px 2px 14px;
+      gap: 10px;
+    }
+    @media (min-width: 768px) {
+      .gallery-list {
+        padding: 4px 4px 16px;
+        gap: 14px;
+      }
+    }
+    .gallery-thumb {
+      border-radius: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gallery-thumb:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+    .gallery-thumb img {
+      height: 140px;
+    }
+    @media (min-width: 768px) {
+      .gallery-thumb {
+        border-radius: 12px;
+      }
+      .gallery-thumb img {
+        height: 200px;
       }
     }
 
@@ -361,15 +543,22 @@
     .feature-list li {
       background: var(--card-bg);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 10px;
       padding: 12px 14px;
-      font-size: 0.86rem;
-      line-height: 1.55;
+      font-size: 0.88rem;
+      line-height: 1.5;
       display: flex;
       align-items: flex-start;
       gap: 10px;
       box-shadow: var(--shadow-card);
       transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    @media (min-width: 768px) {
+      .feature-list li {
+        padding: 14px 16px;
+        border-radius: 12px;
+        font-size: 0.9rem;
+      }
     }
     .feature-list li:hover {
       border-color: var(--accent);
@@ -438,21 +627,7 @@
     .faq-more { margin: 12px 0 0; font-size: 0.86rem; }
     .faq-more a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .faq-more a:hover { text-decoration: underline; }
-
-    /* Google Play ダウンロードボタン */
-    .store-cta-wrap { display: flex; justify-content: center; margin-top: 16px; }
-    @media (min-width: 768px) { .store-cta-wrap { justify-content: flex-start; } }
-    .store-cta-btn {
-      display: inline-flex; align-items: center; gap: 12px; padding: 12px 24px; border-radius: 14px;
-      background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 700; font-size: 0.92rem;
-      transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    }
-    .store-cta-btn:hover { opacity: 0.9; transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16); }
-    .store-cta-btn svg { width: 26px; height: 26px; fill: currentColor; flex-shrink: 0; }
-    .store-cta-text { display: flex; flex-direction: column; line-height: 1.25; text-align: left; }
-    .store-cta-small { font-size: 0.68rem; opacity: 0.8; font-weight: 400; }
   </style>
-<link rel="stylesheet" href="../assets/gallery.css">
 <link rel="stylesheet" href="../assets/footer.css">
 </head>
 <body>
@@ -467,15 +642,30 @@
         <div class="app-meta-head">
           <img class="app-icon-img" src="../assets/icons/pet-health-management.png" alt="ぺっときろくのアイコン">
           <div class="app-title-group">
-            <h1>ぺっときろく</h1>
+            <div class="title-row">
+              <h1>ぺっときろく</h1>
+            </div>
+            <a class="title-manual-link" href="./manual/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>取扱説明書を開く</a>
             <div class="badges-row">
-              <span class="store-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>公開中</span>
+              <span class="store-badge" style="visibility:hidden" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+                Google Play 公開中
+              </span>
               <span class="tag-badge">ペット / 健康管理・記録</span>
             </div>
           </div>
         </div>
 
         <p class="app-lead-desc">「ごはん食べた？お薬は？」で迷わない。多頭飼いの体重・体調・お世話をワンタップ記録、グラフで小さな変化に気づけます。</p>
+        <div class="specs-grid">
+          <span class="spec-item">🐾 小さな変化に気づける詳細記録</span>
+          <span class="spec-item">📅 通院もお世話も忘れないリマインダー</span>
+          <span class="spec-item">📊 グラフで体重・体調の推移がひと目で分かる</span>
+          <span class="spec-item">🐶 犬・猫から鳥・爬虫類まで多頭飼い対応</span>
+          <span class="spec-item">📱 ウィジェットで今日の記録状況をすぐ確認</span>
+          <span class="spec-item">🔄 家族の端末と直接同期、データは端末内に</span>
+        </div>
+
         <div class="store-cta-wrap">
           <a class="store-cta-btn" href="https://play.google.com/store/apps/details?id=com.kaifazucha.pettokiroku&referrer=utm_source%3Dofficial" target="_blank" rel="noopener noreferrer" aria-label="Google Playで入手(Android)">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path  d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
@@ -487,17 +677,10 @@
         </div>
       </div>
 
-      <!-- PC右側：機能ハイライトボックス -->
-      <div class="hero-right-specs">
-        <div class="specs-title">主な機能ハイライト</div>
-        <div class="specs-list">
-          <div class="spec-item"><span>🐾</span> 小さな変化に気づける詳細記録</div>
-          <div class="spec-item"><span>📅</span> 通院もお世話も忘れないリマインダー</div>
-          <div class="spec-item"><span>📊</span> グラフで体重・体調の推移がひと目で分かる</div>
-          <div class="spec-item"><span>🐶</span> 犬・猫から鳥・爬虫類まで多頭飼い対応</div>
-          <div class="spec-item"><span>📱</span> ウィジェットで今日の記録状況をすぐ確認</div>
-          <div class="spec-item"><span>🔄</span> 家族の端末と直接同期、データは端末内に</div>
-        </div>
+      <div class="hero-right">
+        <a class="hero-banner-side gallery-thumb" href="./images/store/feature.webp" title="フィーチャーグラフィックを拡大">
+          <img class="hero-banner-preview" src="./images/store/feature-thumb.webp" alt="ぺっときろく ストア画像(フィーチャーグラフィック)" loading="lazy">
+        </a>
       </div>
     </div>
 
@@ -569,6 +752,10 @@
     </section>
 
     <div class="app-links-wrap">
+      <a class="app-link-card" href="./manual/" target="_blank" rel="noopener noreferrer">
+        <span>取扱説明書</span>
+        <span>&rarr;</span>
+      </a>
       <a class="app-link-card" href="./privacy-policy.html">
         <span>プライバシーポリシー</span>
         <span>&rarr;</span>
